@@ -601,6 +601,126 @@
         "title": "La forma da pistas",
         "message": "Completé La forma da pistas en Palabravo. ¿Te animas al reto semanal?"
       }
+    },
+    {
+      "id": "espanol-2026-11-30",
+      "title": "Entre notas y paisajes",
+      "subtitle": "Conexiones que suenan y lugares que toman forma",
+      "country": "ES",
+      "flag": "🌐",
+      "startsAt": "2026-11-30T03:00:00Z",
+      "endsAt": "2026-12-07T03:00:00Z",
+      "puzzle": {
+        "id": "weekly-espanol-2026-11-30",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "title": "Entre notas y paisajes",
+        "difficulty": "Especial",
+        "dynamic": "connections",
+        "instructions": "Forma cuatro grupos de cuatro palabras. Distingue familias de instrumentos y elementos del paisaje; después responde las preguntas finales.",
+        "groups": [
+          {
+            "category": "Instrumentos de cuerda",
+            "words": [
+              "VIOLÍN",
+              "GUITARRA",
+              "ARPA",
+              "CHELO"
+            ],
+            "hint": "Sus cuerdas vibran al pulsarlas o frotarlas.",
+            "explanation": "En estos instrumentos el sonido nace de cuerdas que vibran: se pueden pulsar, como en el arpa, o frotar con un arco, como en el violín."
+          },
+          {
+            "category": "Instrumentos de viento",
+            "words": [
+              "FLAUTA",
+              "TROMPETA",
+              "CLARINETE",
+              "OBOE"
+            ],
+            "hint": "Para hacerlos sonar se sopla.",
+            "explanation": "Los cuatro son instrumentos de viento: producen sonido mediante la vibración del aire, aunque usan mecanismos diferentes."
+          },
+          {
+            "category": "Elementos de un río",
+            "words": [
+              "NACIENTE",
+              "CAUCE",
+              "RIBERA",
+              "DESEMBOCADURA"
+            ],
+            "hint": "Sigue el agua desde su origen hasta el lugar donde termina su recorrido.",
+            "explanation": "La naciente es el origen del río; el cauce es el lecho por donde corre; la ribera es su orilla y la desembocadura es el lugar donde vierte sus aguas."
+          },
+          {
+            "category": "Formas del relieve terrestre",
+            "words": [
+              "VALLE",
+              "MESETA",
+              "CORDILLERA",
+              "LLANURA"
+            ],
+            "hint": "Piensa en alturas, superficies planas y conjuntos de montañas.",
+            "explanation": "Un valle es una depresión entre alturas; una meseta es una superficie llana elevada; una cordillera es un conjunto de montañas y una llanura es un terreno extenso con pocas desigualdades."
+          }
+        ]
+      },
+      "finalQuestions": [
+        {
+          "prompt": "¿Qué instrumento pertenece a la misma familia que el arpa por la forma en que produce el sonido?",
+          "options": [
+            "Flauta",
+            "Guitarra",
+            "Trompeta",
+            "Oboe"
+          ],
+          "answer": "Guitarra",
+          "explanation": "El arpa y la guitarra son instrumentos de cuerda: el sonido se origina en cuerdas que vibran."
+        },
+        {
+          "prompt": "«Caminamos por la ribera del río». ¿Por dónde caminamos?",
+          "options": [
+            "Por su nacimiento",
+            "Por el fondo del agua",
+            "Por su orilla",
+            "Por una cumbre"
+          ],
+          "answer": "Por su orilla",
+          "explanation": "Ribera nombra la orilla de un río; no es el cauce por donde corre el agua."
+        },
+        {
+          "prompt": "¿Qué forma del relieve es una superficie relativamente llana situada a cierta altura?",
+          "options": [
+            "Valle",
+            "Desembocadura",
+            "Cordillera",
+            "Meseta"
+          ],
+          "answer": "Meseta",
+          "explanation": "Una meseta combina una superficie relativamente llana con una elevación respecto del terreno que la rodea."
+        },
+        {
+          "prompt": "¿Qué comparten la flauta y el clarinete?",
+          "options": [
+            "Son instrumentos de viento",
+            "Producen sonido con cuerdas",
+            "Son formas del relieve",
+            "Nombran partes de un río"
+          ],
+          "answer": "Son instrumentos de viento",
+          "explanation": "Ambos pertenecen a la familia de viento: se sopla para poner en vibración el aire del instrumento."
+        }
+      ],
+      "badge": {
+        "id": "badge-espanol-2026-11-30",
+        "name": "Entre notas y paisajes",
+        "icon": "🎶"
+      },
+      "share": {
+        "title": "Entre notas y paisajes",
+        "message": "Completé Entre notas y paisajes en Palabravo. ¿Te animas al reto semanal?"
+      }
     }
   ]
 }

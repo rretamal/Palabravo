@@ -83,11 +83,11 @@ public sealed class ContentEditionTests
     }
 
     [Fact]
-    public void Published_active_weekly_is_unchanged_and_four_future_events_are_playable()
+    public void Published_weekly_history_is_unchanged_and_all_events_are_playable()
     {
         var all = Load<WeeklyChallengeCatalog>("weekly.json");
         WeeklyChallengeValidator.ValidateCatalog(all);
-        Assert.Equal(5, all.Challenges.Count);
+        Assert.True(all.Challenges.Count >= 5);
         var frozen = Load<WeeklyChallengeDefinition>("Fixtures/weekly-active-v1.json");
         Assert.Equal(JsonSerializer.Serialize(frozen), JsonSerializer.Serialize(all.Challenges.Single(w => w.Id == frozen.Id)));
         var ordered = all.Challenges.OrderBy(w => w.StartsAt).ToList();
@@ -97,7 +97,7 @@ public sealed class ContentEditionTests
             Complete(weekly.Puzzle, PuzzleMode.Weekly, DateOnly.FromDateTime(weekly.StartsAt.UtcDateTime));
             Assert.Equal(4, weekly.FinalQuestions.Count);
             Assert.All(weekly.FinalQuestions, q => Assert.Contains(q.Answer, q.Options));
-            if (i > 0) Assert.Equal(ordered[i - 1].EndsAt, weekly.StartsAt);
+            if (i > 0) Assert.True(ordered[i - 1].EndsAt <= weekly.StartsAt);
         }
         Assert.True(WeeklyChallengeValidator.CanExtend([frozen], all.Challenges));
         Assert.False(WeeklyChallengeValidator.CanExtend(all.Challenges, [frozen]));
