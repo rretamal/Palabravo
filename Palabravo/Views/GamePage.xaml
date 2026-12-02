@@ -94,8 +94,8 @@
                 </Border>
                 <Label Text="{Binding QuizPrompt}" Style="{StaticResource EditorialTitle}" FontSize="25" HorizontalTextAlignment="Center" />
                 <VerticalStackLayout IsVisible="{Binding IsWrittenAnswer}" Spacing="12">
-                    <Label Text="Piénsalo… ¿qué palabra completa la frase?" FontSize="13" TextColor="{StaticResource Muted}" HorizontalTextAlignment="Center" />
-                    <Entry Text="{Binding WrittenAnswer}" Placeholder="Escribe un adjetivo" MaxLength="80"
+                    <Label Text="Lee la consigna y escribe la palabra solicitada." FontSize="13" TextColor="{StaticResource Muted}" HorizontalTextAlignment="Center" />
+                    <Entry Text="{Binding WrittenAnswer}" Placeholder="Escribe tu respuesta" MaxLength="80"
                            IsSpellCheckEnabled="False" IsTextPredictionEnabled="False" ReturnType="Done"
                            ReturnCommand="{Binding CheckWrittenAnswerCommand}" SemanticProperties.Description="Tu respuesta, sin alternativas" />
                     <Button Text="Comprobar palabra" Command="{Binding CheckWrittenAnswerCommand}" />

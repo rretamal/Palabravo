@@ -10,7 +10,8 @@ public sealed class PuzzleDefinition
     public string Difficulty { get; set; } = string.Empty;
     public string Dynamic { get; set; } = "connections";
     public List<PathQuestion> Questions { get; set; } = [];
-    public string DynamicLabel => Dynamic switch { "recall" => "No te confíes", "bridge" => "Completa", "trivia" => "Trivia", "pieces" => "Combina", "intruder" => "El intruso", "visual" => "Observa", _ => "Conecta" };
+    public string? ActivityLabel { get; set; }
+    public string DynamicLabel => !string.IsNullOrWhiteSpace(ActivityLabel) ? ActivityLabel : Dynamic switch { "recall" => "No te confíes", "bridge" => "Completa", "trivia" => "Trivia", "pieces" => "Combina", "intruder" => "El intruso", "visual" => "Observa", _ => "Conecta" };
     public string Instructions { get; set; } = "Encuentra cuatro conjuntos de cuatro palabras relacionadas.";
     public List<PuzzleGroup> Groups { get; set; } = [];
 }

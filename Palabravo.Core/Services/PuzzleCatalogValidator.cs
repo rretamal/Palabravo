@@ -29,7 +29,8 @@ public static class PuzzleCatalogValidator
 
     public static void ValidatePuzzle(PuzzleDefinition puzzle)
     {
-        if (puzzle.ContentVersion < 1 || string.IsNullOrWhiteSpace(puzzle.Title) || string.IsNullOrWhiteSpace(puzzle.Difficulty))
+        if (puzzle.ContentVersion < 1 || string.IsNullOrWhiteSpace(puzzle.Title) || string.IsNullOrWhiteSpace(puzzle.Difficulty)
+            || puzzle.ActivityLabel is { Length: > 32 })
             throw new InvalidDataException($"El reto {puzzle.Id} tiene metadatos incompletos.");
         if (puzzle.Dynamic != "connections")
         {

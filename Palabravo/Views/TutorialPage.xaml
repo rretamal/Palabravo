@@ -138,6 +138,20 @@
                            FontSize="12" TextColor="{StaticResource Ink}" />
                 </Border>
 
+                <Border Style="{StaticResource Card}" Padding="14">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Más formas de jugar" FontFamily="OpenSansSemibold" FontSize="16" />
+                        <Label Text="Adivinanzas: interpreta todas las pistas antes de elegir. Una palabra puede tener más de un sentido."
+                               FontSize="13" TextColor="{StaticResource Muted}" />
+                        <Label Text="Cine: reconoce una película por su historia. Los títulos alternativos aparecen juntos cuando cambian según el país."
+                               FontSize="13" TextColor="{StaticResource Muted}" />
+                        <Label Text="Jeroglíficos: combina palabras o interpreta su posición en la imagen. La consigna indica qué debes buscar."
+                               FontSize="13" TextColor="{StaticResource Muted}" />
+                        <Label Text="También encontrarás frases para completar, intrusos, piezas y respuestas escritas. En todos los retos tienes un máximo de tres errores y dos pistas."
+                               FontSize="13" TextColor="{StaticResource Muted}" />
+                    </VerticalStackLayout>
+                </Border>
+
                 <Button Text="Entendido, jugar" Clicked="OnBackClicked" />
             </VerticalStackLayout>
         </ScrollView>

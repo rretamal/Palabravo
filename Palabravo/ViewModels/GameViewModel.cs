@@ -243,7 +243,7 @@ public partial class GameViewModel(
                 }
                 if (outcome.Kind is SubmissionKind.Won or SubmissionKind.Lost) await FinishGameAsync();
                 else if (outcome.Kind == SubmissionKind.Correct) ShowPathQuestion();
-                else QuizFeedback = IsWrittenAnswer ? "Busca otro adjetivo. Puedes pedir la primera letra en Ayudas." : "Esa respuesta no encaja. Prueba otra vez.";
+                else QuizFeedback = IsWrittenAnswer ? "Esa palabra no encaja. Revisa la consigna o pide una pista." : "Esa respuesta no encaja. Prueba otra vez.";
             }
             finally { IsBusy = false; }
             return;

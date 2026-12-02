@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
@@ -24,6 +24,7 @@
     <None Include="../Palabravo/Palabravo.csproj" Link="app-project.xml" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../Web/public/content/*_board.png" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Fixtures/weekly-active-v1.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/daily-before-expansion.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../Web/public/content/weekly.json" Link="weekly.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

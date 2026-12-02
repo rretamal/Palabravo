@@ -6,6 +6,7 @@ const read = name => JSON.parse(readFileSync(resolve(content, name), 'utf8'))
 const requireValue = (condition, message) => { if (!condition) throw new Error(message) }
 function validatePuzzle(puzzle, explanations = true) {
   requireValue(puzzle.id && puzzle.title && puzzle.contentVersion >= 1, 'Incomplete puzzle')
+  requireValue(puzzle.activityLabel == null || (typeof puzzle.activityLabel === 'string' && puzzle.activityLabel.length <= 32), `${puzzle.id}: activity label`)
   if ((puzzle.dynamic ?? 'connections') === 'connections') {
     requireValue(puzzle.groups.length === 4, `${puzzle.id}: groups`)
     const words = puzzle.groups.flatMap(group => {
@@ -19,7 +20,7 @@ function validatePuzzle(puzzle, explanations = true) {
       requireValue(q.prompt && q.answer && q.answer.length <= 80 && q.explanation && q.hint, `${puzzle.id}: question fields`)
       if (puzzle.dynamic !== 'recall') requireValue(q.options.length === 4 && new Set(q.options).size === 4 && q.options.includes(q.answer), `${puzzle.id}: options`)
       if (puzzle.dynamic === 'pieces') requireValue(q.fragments.length === 4 && new Set(q.fragments).size === 4 && q.solutionParts.length === 2 && q.solutionParts.every(p => q.fragments.includes(p)) && q.solutionParts.join('').toLocaleLowerCase('es') === q.answer.toLocaleLowerCase('es'), `${puzzle.id}: pieces`)
-      if (puzzle.dynamic === 'visual') requireValue(q.imageSource && (/^https:\/\//.test(q.imageSource) || existsSync(resolve(content, q.imageSource))), `${puzzle.id}: missing image`)
+      if (puzzle.dynamic === 'visual') requireValue(q.imageDescription && q.imageSource && (/^https:\/\//.test(q.imageSource) || existsSync(resolve(content, q.imageSource))), `${puzzle.id}: missing image or accessible description`)
     }
   }
 }

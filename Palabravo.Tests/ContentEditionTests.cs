@@ -19,7 +19,7 @@ public sealed class ContentEditionTests
         var daily = Load<DailyChallengeCatalog>("daily.json");
         DailyChallengeValidator.Validate(daily);
         var first = new DateOnly(2026, 10, 21);
-        Assert.Equal(14, daily.Entries.Count);
+        Assert.Equal(37, daily.Entries.Count);
         for (var i = 0; i < 14; i++)
         {
             var date = first.AddDays(i);
@@ -28,6 +28,34 @@ public sealed class ContentEditionTests
             Assert.DoesNotContain(puzzle.Id, Load<List<PuzzleDefinition>>("puzzles.json").Select(p => p.Id));
             Complete(puzzle, PuzzleMode.Daily, date);
         }
+        foreach (var entry in daily.Entries.Skip(14))
+            Complete(entry.Puzzle, PuzzleMode.Daily, entry.Date);
+    }
+
+    [Fact]
+    public void Expanded_bank_has_two_hundred_unique_questions_and_preserves_published_daily_content()
+    {
+        var previous = Load<DailyChallengeCatalog>("Fixtures/daily-before-expansion.json");
+        var daily = Load<DailyChallengeCatalog>("daily.json");
+        Assert.Equal(14, previous.Entries.Count);
+        Assert.True(DailyContentSchedule.CanReplace(previous, daily));
+        Assert.Equal(JsonSerializer.Serialize(previous.Entries), JsonSerializer.Serialize(daily.Entries.Take(14)));
+
+        var additions = daily.Entries.Skip(14).ToList();
+        Assert.Equal(23, additions.Count);
+        var first = new DateOnly(2026, 12, 2);
+        for (var i = 0; i < additions.Count; i++)
+        {
+            Assert.Equal(first.AddDays(i), additions[i].Date);
+            Assert.Same(additions[i].Puzzle, DailyContentSchedule.Select(daily, additions[i].Date));
+        }
+        Assert.Equal(91, additions.Sum(e => e.Puzzle.Questions.Count));
+        var prompts = Load<List<PuzzleDefinition>>("puzzles.json").SelectMany(p => p.Questions).Select(q => q.Prompt)
+            .Concat(daily.Entries.SelectMany(e => e.Puzzle.Questions).Select(q => q.Prompt))
+            .Concat(Load<WeeklyChallengeCatalog>("weekly.json").Challenges.SelectMany(w => w.FinalQuestions).Select(q => q.Prompt))
+            .Select(prompt => prompt.Trim().ToUpperInvariant()).ToList();
+        Assert.Equal(200, prompts.Count);
+        Assert.Equal(200, prompts.Distinct().Count());
     }
 
     [Fact]
@@ -114,7 +142,7 @@ public sealed class ContentEditionTests
         var legacy = Load<List<PuzzleDefinition>>("legacy-puzzles.json");
         var current = Load<List<PuzzleDefinition>>("puzzles.json");
         Assert.Equal(legacy.Select(p => (p.Id, p.Order)), current.Select(p => (p.Id, p.Order)));
-        Assert.All(current, p => Assert.Equal(3, p.ContentVersion));
+        Assert.All(current, p => Assert.Equal(new[] { 3, 11, 15, 19, 26, 29 }.Contains(p.Order) ? 4 : 3, p.ContentVersion));
         Assert.All(current.SelectMany(p => p.Groups), g => Assert.False(string.IsNullOrWhiteSpace(g.Explanation)));
         var project = XDocument.Load(Path.Combine(AppContext.BaseDirectory, "app-project.xml"));
         var assets = project.Descendants("MauiAsset").ToList();
@@ -122,8 +150,36 @@ public sealed class ContentEditionTests
         Assert.Contains(assets, a => (string?)a.Attribute("LogicalName") == "daily.json");
         var images = current.Concat(Load<DailyChallengeCatalog>("daily.json").Entries.Select(e => e.Puzzle))
             .SelectMany(p => p.Questions).Where(q => q.ImageSource is not null).Select(q => q.ImageSource!).Distinct().ToList();
-        Assert.Equal(3, images.Count);
+        Assert.Equal(8, images.Count);
+        Assert.Equal(6, images.Count(file => file.StartsWith("rebus_")));
         Assert.All(images, file => Assert.True(File.Exists(Path.Combine(AppContext.BaseDirectory, file))));
+    }
+
+    [Fact]
+    public void Themed_activities_keep_supported_rules_and_have_accessible_visual_clues()
+    {
+        var current = Load<List<PuzzleDefinition>>("puzzles.json");
+        var themed = current.Where(p => p.ActivityLabel is not null).ToList();
+        Assert.Equal(6, themed.Count);
+        Assert.Equal(2, themed.Count(p => p.DynamicLabel == "Adivinanzas"));
+        Assert.Equal(2, themed.Count(p => p.DynamicLabel == "Cine"));
+        Assert.Equal(2, themed.Count(p => p.DynamicLabel == "Jeroglíficos"));
+        foreach (var puzzle in themed)
+        {
+            Assert.Contains(puzzle.Dynamic, new[] { "trivia", "visual" });
+            Assert.InRange(puzzle.Questions.Count, 3, 5);
+            PuzzleCatalogValidator.ValidatePuzzle(puzzle);
+            Complete(puzzle, PuzzleMode.Challenge, new(2026, 12, 1));
+            foreach (var question in puzzle.Questions.Where(q => q.ImageSource is not null))
+            {
+                Assert.False(string.IsNullOrWhiteSpace(question.ImageDescription));
+                Assert.True(File.Exists(Path.Combine(AppContext.BaseDirectory, question.ImageSource!)));
+            }
+            // Earlier clients ignore the presentation label and retain the same answer rules.
+            var compatible = Copy(puzzle);
+            compatible.ActivityLabel = null;
+            Complete(compatible, PuzzleMode.Challenge, new(2026, 12, 1));
+        }
     }
 
     [Fact]

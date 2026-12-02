@@ -599,6 +599,1557 @@
         ],
         "instructions": "Lee la pregunta en su contexto y elige una respuesta."
       }
+    },
+    {
+      "date": "2026-12-02",
+      "puzzle": {
+        "id": "daily-2026-12-02",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Objetos que hablan",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "Tengo dos agujas que avanzan sin coser y una cara que te dice cuándo salir. ¿Qué soy?",
+            "options": [
+              "Un reloj de agujas",
+              "Una brújula",
+              "Una máquina de coser",
+              "Un termómetro"
+            ],
+            "answer": "Un reloj de agujas",
+            "explanation": "Las agujas del reloj señalan la hora sobre una esfera, llamada también cara. No atraviesan tela.",
+            "hint": "Las agujas pequeñas y grandes indican medidas distintas de tiempo."
+          },
+          {
+            "prompt": "Cuando estás bajo el sol, puedo seguirte por el suelo. Si una nube tapa la luz, pierdo mi contorno. ¿Qué soy?",
+            "options": [
+              "Tu sombra",
+              "Tu reflejo en un espejo",
+              "Tu huella",
+              "Tu eco"
+            ],
+            "answer": "Tu sombra",
+            "explanation": "La sombra aparece donde tu cuerpo bloquea la luz. Su forma depende de la dirección de esa luz.",
+            "hint": "Necesito una fuente de luz y algo que la bloquee."
+          },
+          {
+            "prompt": "Cuanta más tierra sacas de mí, más grande me vuelvo. ¿Qué soy?",
+            "options": [
+              "Un agujero",
+              "Una montaña",
+              "Un montón de tierra",
+              "Una piedra"
+            ],
+            "answer": "Un agujero",
+            "explanation": "Al retirar tierra del interior de un agujero, aumenta el espacio vacío que lo forma.",
+            "hint": "La respuesta nombra el espacio que queda, no lo que sacas."
+          },
+          {
+            "prompt": "Tengo un ojo diminuto y atravieso la tela. Por ese ojo pasa un hilo, pero no puedo ver. ¿Qué soy?",
+            "options": [
+              "Una aguja de coser",
+              "Un botón",
+              "Un alfiler sin cabeza",
+              "Una tijera"
+            ],
+            "answer": "Una aguja de coser",
+            "explanation": "El ojo de la aguja es el orificio por el que se enhebra el hilo. La punta atraviesa la tela.",
+            "hint": "El hilo debe pasar por un pequeño orificio."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "puzzle": {
+        "id": "daily-2026-12-03",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Cine con mucho corazón",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Un niño quiere ser músico, pero su familia se lo prohíbe. Durante el Día de Muertos entra en el mundo de sus antepasados. ¿Qué película es?",
+            "options": [
+              "Coco",
+              "Encanto",
+              "Soul",
+              "Luca"
+            ],
+            "answer": "Coco",
+            "explanation": "Miguel viaja al mundo de los muertos en Coco. La música y la memoria de su familia son el centro de la historia.",
+            "hint": "El protagonista se llama Miguel."
+          },
+          {
+            "prompt": "Una rata con un olfato extraordinario sueña con cocinar y ayuda a un joven en un restaurante de París. ¿Qué película es?",
+            "options": [
+              "Ratatouille",
+              "Zootopia / Zootrópolis",
+              "Madagascar",
+              "La vida secreta de tus mascotas"
+            ],
+            "answer": "Ratatouille",
+            "explanation": "Remy es la rata que cocina con ayuda de Linguini en Ratatouille. El restaurante parisino distingue esta historia.",
+            "hint": "La rata protagonista se llama Remy."
+          },
+          {
+            "prompt": "Un anciano hace volar su casa con miles de globos. Sin planearlo, lleva a un joven explorador como compañero. ¿Qué película es?",
+            "options": [
+              "Up",
+              "El viaje de Chihiro",
+              "El castillo ambulante",
+              "Peter Pan"
+            ],
+            "answer": "Up",
+            "explanation": "Carl eleva su casa con globos y descubre que Russell viaja con él. Ambos protagonizan Up.",
+            "hint": "El compañero de viaje se llama Russell."
+          },
+          {
+            "prompt": "Un robot compacta basura en una Tierra abandonada. Su encuentro con una robot llamada EVA lo lleva al espacio. ¿Qué película es?",
+            "options": [
+              "WALL·E",
+              "Robots",
+              "Big Hero 6",
+              "El gigante de hierro"
+            ],
+            "answer": "WALL·E",
+            "explanation": "WALL·E limpia los residuos que quedaron en la Tierra. EVA llega buscando señales de vida vegetal.",
+            "hint": "El trabajo del protagonista consiste en compactar residuos."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "puzzle": {
+        "id": "daily-2026-12-04",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Busca la misma palabra para los dos contextos. Tienes tres errores para todo el reto.",
+        "title": "Doble sentido en casa",
+        "dynamic": "bridge",
+        "activityLabel": "Completa",
+        "questions": [
+          {
+            "prompt": "Completa con la misma palabra: el ___ maulló · levantó el coche con un ___.",
+            "options": [
+              "Gato",
+              "Perro",
+              "Motor",
+              "Rueda"
+            ],
+            "answer": "Gato",
+            "explanation": "Gato puede ser un felino o el dispositivo que eleva un vehículo para cambiar una rueda.",
+            "hint": "La primera pista nombra un animal; la segunda, una herramienta."
+          },
+          {
+            "prompt": "Completa: el ___ buscó queso · hizo clic con el ___ del ordenador.",
+            "options": [
+              "Ratón",
+              "Teclado",
+              "Conejo",
+              "Cursor"
+            ],
+            "answer": "Ratón",
+            "explanation": "Ratón nombra tanto al pequeño roedor como al dispositivo usado para mover el puntero y hacer clic.",
+            "hint": "Un mismo nombre conecta un animal y un dispositivo."
+          },
+          {
+            "prompt": "Completa: cortó madera con una ___ · recorrió una ___ de montañas.",
+            "options": [
+              "Sierra",
+              "Lima",
+              "Cordillera",
+              "Cuchilla"
+            ],
+            "answer": "Sierra",
+            "explanation": "Sierra puede nombrar una herramienta dentada y una cadena montañosa.",
+            "hint": "Piensa en dientes de metal y en picos del paisaje."
+          },
+          {
+            "prompt": "Completa: pidió la ___ del restaurante · sacó una ___ de la baraja.",
+            "options": [
+              "Carta",
+              "Cuenta",
+              "Mesa",
+              "Ficha"
+            ],
+            "answer": "Carta",
+            "explanation": "La carta de un restaurante enumera sus platos; una carta de baraja es un naipe.",
+            "hint": "El primer objeto permite elegir qué comer."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "puzzle": {
+        "id": "daily-2026-12-05",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "La consigna define la regla: elige la única opción que no la cumple.",
+        "title": "El intruso entre las expresiones",
+        "dynamic": "intruder",
+        "activityLabel": "El intruso",
+        "questions": [
+          {
+            "prompt": "Tres expresiones indican rapidez. ¿Cuál indica lentitud?",
+            "options": [
+              "A paso de tortuga",
+              "En un abrir y cerrar de ojos",
+              "A toda velocidad",
+              "En un santiamén"
+            ],
+            "answer": "A paso de tortuga",
+            "explanation": "A paso de tortuga significa muy despacio. Las otras expresiones señalan rapidez o muy poco tiempo.",
+            "hint": "El animal de una de las expresiones sugiere su velocidad."
+          },
+          {
+            "prompt": "Tres expresiones indican rendirse. ¿Cuál significa seguir esforzándose?",
+            "options": [
+              "Seguir al pie del cañón",
+              "Tirar la toalla",
+              "Bajar los brazos",
+              "Darse por vencido"
+            ],
+            "answer": "Seguir al pie del cañón",
+            "explanation": "Seguir al pie del cañón expresa que se continúa con una tarea pese a las dificultades. Las demás expresan abandono.",
+            "hint": "Busca la única que implica continuar."
+          },
+          {
+            "prompt": "Tres expresiones se refieren a guardar silencio. ¿Cuál significa hablar demasiado?",
+            "options": [
+              "Hablar por los codos",
+              "Cerrar el pico",
+              "No decir ni una palabra",
+              "Mantener la boca cerrada"
+            ],
+            "answer": "Hablar por los codos",
+            "explanation": "Hablar por los codos significa hablar mucho. Las otras tres expresiones se refieren a callar.",
+            "hint": "La respuesta debe indicar abundancia de palabras."
+          },
+          {
+            "prompt": "Tres expresiones indican que algo es fácil. ¿Cuál indica dificultad?",
+            "options": [
+              "Ser un hueso duro de roer",
+              "Ser pan comido",
+              "Ser coser y cantar",
+              "Ser un juego de niños"
+            ],
+            "answer": "Ser un hueso duro de roer",
+            "explanation": "Un hueso duro de roer representa un problema difícil. Las otras expresiones presentan algo como sencillo.",
+            "hint": "Piensa qué objeto exige más esfuerzo para roerlo."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "puzzle": {
+        "id": "daily-2026-12-06",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Toca dos piezas en orden y pulsa Combinar piezas. Usa las pistas para construir la palabra.",
+        "title": "Palabras que hacen cosas",
+        "dynamic": "pieces",
+        "activityLabel": "Combina",
+        "questions": [
+          {
+            "prompt": "Une dos piezas para nombrar el utensilio que abre latas de conserva.",
+            "options": [
+              "Abrelatas",
+              "Abrebotellas",
+              "Sacacorchos",
+              "Paraguas"
+            ],
+            "answer": "Abrelatas",
+            "explanation": "ABRE y LATAS forman ABRELATAS, el utensilio que permite abrir ese tipo de envase.",
+            "hint": "El nombre combina la acción con el recipiente.",
+            "fragments": [
+              "ABRE",
+              "LATAS",
+              "PARA",
+              "SOL"
+            ],
+            "solutionParts": [
+              "ABRE",
+              "LATAS"
+            ]
+          },
+          {
+            "prompt": "Forma la palabra para una actividad que haces por diversión y para pasar el tiempo.",
+            "options": [
+              "Pasatiempo",
+              "Contratiempo",
+              "Pasamanos",
+              "Rompecabezas"
+            ],
+            "answer": "Pasatiempo",
+            "explanation": "PASA y TIEMPO forman PASATIEMPO, una actividad de entretenimiento.",
+            "hint": "El nombre incluye aquello que transcurre mientras te entretienes.",
+            "fragments": [
+              "PASA",
+              "TIEMPO",
+              "CONTRA",
+              "MANOS"
+            ],
+            "solutionParts": [
+              "PASA",
+              "TIEMPO"
+            ]
+          },
+          {
+            "prompt": "Forma el nombre del flotador que se usa para evitar que una persona se hunda en el agua.",
+            "options": [
+              "Salvavidas",
+              "Guardameta",
+              "Paracaídas",
+              "Rompeolas"
+            ],
+            "answer": "Salvavidas",
+            "explanation": "SALVA y VIDAS forman SALVAVIDAS, que puede nombrar un flotador de seguridad.",
+            "hint": "La segunda pieza nombra lo que se intenta proteger.",
+            "fragments": [
+              "SALVA",
+              "VIDAS",
+              "GUARDA",
+              "METAS"
+            ],
+            "solutionParts": [
+              "SALVA",
+              "VIDAS"
+            ]
+          },
+          {
+            "prompt": "Forma el nombre del electrodoméstico que lava platos, vasos y otros elementos de la vajilla.",
+            "options": [
+              "Lavavajillas",
+              "Lavadora",
+              "Aspiradora",
+              "Secadora"
+            ],
+            "answer": "Lavavajillas",
+            "explanation": "LAVA y VAJILLAS forman LAVAVAJILLAS. La segunda pieza especifica qué se lava.",
+            "hint": "La primera pieza debe indicar la acción de lavar.",
+            "fragments": [
+              "LAVA",
+              "VAJILLAS",
+              "SACA",
+              "PUNTAS"
+            ],
+            "solutionParts": [
+              "LAVA",
+              "VAJILLAS"
+            ]
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "puzzle": {
+        "id": "daily-2026-12-07",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Escribe la palabra solicitada. Las tildes omitidas se aceptan; la explicación muestra la grafía correcta.",
+        "title": "Tres plurales con sorpresa",
+        "dynamic": "recall",
+        "activityLabel": "Escribe",
+        "questions": [
+          {
+            "prompt": "Escribe el plural de régimen, como en «distintos ___ alimenticios».",
+            "answer": "regímenes",
+            "acceptedAnswers": [],
+            "explanation": "El plural de régimen es regímenes. La sílaba tónica cambia: régimen lleva la fuerza en ré y regímenes la lleva en gí.",
+            "hint": "El plural termina en -menes y lleva la fuerza en gí.",
+            "options": []
+          },
+          {
+            "prompt": "Escribe el plural de carácter en «La contraseña debe tener doce ___».",
+            "answer": "caracteres",
+            "acceptedAnswers": [],
+            "explanation": "El plural de carácter es caracteres. Cambia la sílaba tónica y no lleva tilde; en el contexto se habla de los signos de una contraseña.",
+            "hint": "Termina en -teres y no lleva tilde.",
+            "options": []
+          },
+          {
+            "prompt": "Escribe el plural de espécimen en «El museo conserva varios ___ de esa especie».",
+            "answer": "especímenes",
+            "acceptedAnswers": [],
+            "explanation": "El plural de espécimen es especímenes. La sílaba tónica cambia y en el plural la fuerza recae en cí.",
+            "hint": "Termina en -címenes.",
+            "options": []
+          }
+        ],
+        "difficulty": "Difícil"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "puzzle": {
+        "id": "daily-2026-12-08",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "No todo es literal",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "Estoy llena de agujeros y, aun así, puedo retener agua. Me aprietas y la suelto. ¿Qué soy?",
+            "options": [
+              "Una esponja",
+              "Un colador",
+              "Una red",
+              "Un embudo"
+            ],
+            "answer": "Una esponja",
+            "explanation": "Los poros de la esponja retienen agua; al comprimirla, parte de esa agua sale. Un colador deja pasar el líquido.",
+            "hint": "Mis agujeros son pequeños poros."
+          },
+          {
+            "prompt": "Todos mis peldaños permanecen quietos mientras tú subes y bajas por ellos. No tengo motor. ¿Qué soy?",
+            "options": [
+              "Una escalera fija",
+              "Una escalera mecánica",
+              "Un ascensor",
+              "Una cinta transportadora"
+            ],
+            "answer": "Una escalera fija",
+            "explanation": "En una escalera fija se mueve quien la utiliza; los peldaños no se desplazan ni necesitan motor.",
+            "hint": "Quien cambia de altura eres tú."
+          },
+          {
+            "prompt": "Tengo cuello y cuerpo, pero no cabeza. Me cierras con un tapón para que no se escape el líquido. ¿Qué soy?",
+            "options": [
+              "Una botella",
+              "Un vaso",
+              "Un plato",
+              "Un tenedor"
+            ],
+            "answer": "Una botella",
+            "explanation": "Cuello y cuerpo nombran partes de una botella. El tapón cierra la boca del recipiente.",
+            "hint": "Mi parte superior suele ser más estrecha que el cuerpo."
+          },
+          {
+            "prompt": "Tengo cara y cruz, pero no puedo mirarte ni rezar. Puedo decidir quién empieza si me lanzas al aire. ¿Qué soy?",
+            "options": [
+              "Una moneda",
+              "Un dado",
+              "Una ficha sin marcas",
+              "Una llave"
+            ],
+            "answer": "Una moneda",
+            "explanation": "Cara y cruz son los nombres de los lados de una moneda. Lanzarla permite escoger entre dos resultados.",
+            "hint": "Tengo dos lados que sirven para un sorteo."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "puzzle": {
+        "id": "daily-2026-12-09",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Mundos animados",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Alegría y Tristeza se pierden dentro de la mente de una niña que acaba de mudarse. ¿Qué película es?",
+            "options": [
+              "Del revés / Intensa-Mente",
+              "Soul",
+              "Red",
+              "Luca"
+            ],
+            "answer": "Del revés / Intensa-Mente",
+            "explanation": "La primera película Inside Out muestra las emociones de Riley y el recorrido de Alegría y Tristeza por su mente.",
+            "hint": "La niña se llama Riley."
+          },
+          {
+            "prompt": "Una reina pierde el control de su poder sobre el hielo. Su hermana sale a buscarla, acompañada por un hombre de las montañas y un reno. ¿Qué película es?",
+            "options": [
+              "Frozen",
+              "Enredados",
+              "Valiente",
+              "La princesa y el sapo"
+            ],
+            "answer": "Frozen",
+            "explanation": "Elsa y Anna son las hermanas de Frozen. Kristoff y su reno Sven acompañan la búsqueda.",
+            "hint": "Las hermanas se llaman Anna y Elsa."
+          },
+          {
+            "prompt": "Un cachorro de león huye después de la muerte de su padre y crece lejos de su reino junto a un suricato y un facóquero. ¿Qué película es?",
+            "options": [
+              "El rey león",
+              "Bambi",
+              "Tarzán",
+              "El libro de la selva"
+            ],
+            "answer": "El rey león",
+            "explanation": "Simba crece con Timón y Pumba después de abandonar las Tierras del Reino. Esa combinación identifica El rey león.",
+            "hint": "Sus amigos se llaman Timón y Pumba."
+          },
+          {
+            "prompt": "Un joven vikingo se hace amigo de un dragón herido en lugar de matarlo. Juntos cambian la relación entre su pueblo y esas criaturas. ¿Qué película es?",
+            "options": [
+              "Cómo entrenar a tu dragón",
+              "Raya y el último dragón",
+              "Mi amigo el dragón",
+              "Dragonheart"
+            ],
+            "answer": "Cómo entrenar a tu dragón",
+            "explanation": "Hipo ayuda a un Furia Nocturna y aprende a volar con él en Cómo entrenar a tu dragón.",
+            "hint": "El muchacho se llama Hipo."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "puzzle": {
+        "id": "daily-2026-12-10",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Busca la misma palabra para los dos contextos. Tienes tres errores para todo el reto.",
+        "title": "Animales, voces y herramientas",
+        "dynamic": "bridge",
+        "activityLabel": "Completa",
+        "questions": [
+          {
+            "prompt": "Completa: el ave abrió el ___ · cavó la tierra con un ___.",
+            "options": [
+              "Pico",
+              "Ala",
+              "Mazo",
+              "Palo"
+            ],
+            "answer": "Pico",
+            "explanation": "Pico nombra la parte saliente de la boca de un ave y una herramienta para excavar o romper superficies duras.",
+            "hint": "La herramienta tiene un extremo puntiagudo."
+          },
+          {
+            "prompt": "Completa: se mordió la ___ · el español es una ___.",
+            "options": [
+              "Lengua",
+              "Boca",
+              "Palabra",
+              "Voz"
+            ],
+            "answer": "Lengua",
+            "explanation": "Lengua puede ser el órgano de la boca o un idioma compartido por una comunidad.",
+            "hint": "El segundo uso equivale a idioma."
+          },
+          {
+            "prompt": "Completa: abrió la puerta con su ___ · cerró la ___ de paso del agua.",
+            "options": [
+              "Llave",
+              "Cerradura",
+              "Tubería",
+              "Manija"
+            ],
+            "answer": "Llave",
+            "explanation": "Llave es el objeto que acciona una cerradura y también el mecanismo con el que se abre o cierra el paso de un fluido.",
+            "hint": "En ambos casos permite abrir o cerrar, pero cosas distintas."
+          },
+          {
+            "prompt": "Completa: una ___ cayó del ala · firmó con una ___ estilográfica.",
+            "options": [
+              "Pluma",
+              "Tinta",
+              "Hoja",
+              "Punta"
+            ],
+            "answer": "Pluma",
+            "explanation": "Pluma nombra una estructura del plumaje de un ave y un instrumento de escritura con depósito de tinta.",
+            "hint": "El instrumento de escritura comparte nombre con algo de las aves."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "puzzle": {
+        "id": "daily-2026-12-11",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "La consigna define la regla: elige la única opción que no la cumple.",
+        "title": "El sentido infiltrado",
+        "dynamic": "intruder",
+        "activityLabel": "El intruso",
+        "questions": [
+          {
+            "prompt": "Tres frases usan brazo para una parte del cuerpo humano. ¿Cuál usa otro sentido?",
+            "options": [
+              "El brazo del río rodea la isla.",
+              "Se vendó el brazo derecho.",
+              "Levantó el brazo para saludar.",
+              "Sintió frío en ambos brazos."
+            ],
+            "answer": "El brazo del río rodea la isla.",
+            "explanation": "El brazo de un río es una ramificación de su curso. En las otras frases se habla de extremidades humanas.",
+            "hint": "Busca un elemento del paisaje."
+          },
+          {
+            "prompt": "Tres frases usan copa como recipiente. ¿Cuál se refiere a una parte de un árbol?",
+            "options": [
+              "El pájaro se posó en la copa del pino.",
+              "Llenó la copa de agua.",
+              "Lavó la copa después de cenar.",
+              "La copa cayó y se rompió."
+            ],
+            "answer": "El pájaro se posó en la copa del pino.",
+            "explanation": "La copa de un árbol reúne su parte superior y sus ramas. Las otras copas son recipientes.",
+            "hint": "Una de las frases menciona un pino."
+          },
+          {
+            "prompt": "Tres frases usan ratón como animal. ¿Cuál usa otro sentido?",
+            "options": [
+              "El ratón dejó de responder al hacer clic.",
+              "El ratón se escondió bajo la mesa.",
+              "El ratón mordisqueó el pan.",
+              "El gato persiguió al ratón."
+            ],
+            "answer": "El ratón dejó de responder al hacer clic.",
+            "explanation": "Hacer clic indica que ratón nombra un dispositivo informático, no al roedor.",
+            "hint": "Fíjate en la acción que se realiza con el ratón."
+          },
+          {
+            "prompt": "Tres frases usan raíz para una parte de una planta. ¿Cuál se refiere al origen de un problema?",
+            "options": [
+              "Busquemos la raíz del conflicto.",
+              "La raíz absorbió agua del suelo.",
+              "La raíz del rosal quedó expuesta.",
+              "El jardinero cubrió la raíz con tierra."
+            ],
+            "answer": "Busquemos la raíz del conflicto.",
+            "explanation": "La raíz de un conflicto es su causa u origen. Las otras frases se refieren a la estructura de una planta.",
+            "hint": "Una de las raíces no está en una planta."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "puzzle": {
+        "id": "daily-2026-12-12",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Toca dos piezas en orden y pulsa Combinar piezas. Usa las pistas para construir la palabra.",
+        "title": "Herramientas en dos piezas",
+        "dynamic": "pieces",
+        "activityLabel": "Combina",
+        "questions": [
+          {
+            "prompt": "Forma el nombre del mecanismo que retira la lluvia del vidrio delantero de un coche.",
+            "options": [
+              "Limpiaparabrisas",
+              "Parachoques",
+              "Guardabarros",
+              "Salpicadero"
+            ],
+            "answer": "Limpiaparabrisas",
+            "explanation": "LIMPIA y PARABRISAS forman LIMPIAPARABRISAS. El mecanismo desplaza el agua sobre el vidrio delantero.",
+            "hint": "Una pieza indica la acción y otra nombra el vidrio.",
+            "fragments": [
+              "LIMPIA",
+              "PARABRISAS",
+              "GIRA",
+              "VIDAS"
+            ],
+            "solutionParts": [
+              "LIMPIA",
+              "PARABRISAS"
+            ]
+          },
+          {
+            "prompt": "Forma la palabra que nombra a la persona encargada de vigilar y proteger los bosques.",
+            "options": [
+              "Guardabosques",
+              "Guardacostas",
+              "Guardameta",
+              "Portavoz"
+            ],
+            "answer": "Guardabosques",
+            "explanation": "GUARDA y BOSQUES forman GUARDABOSQUES. Su función se relaciona con la protección de zonas forestales.",
+            "hint": "La segunda pieza indica el espacio natural que protege.",
+            "fragments": [
+              "GUARDA",
+              "BOSQUES",
+              "PORTA",
+              "AGUAS"
+            ],
+            "solutionParts": [
+              "GUARDA",
+              "BOSQUES"
+            ]
+          },
+          {
+            "prompt": "Forma el nombre del soporte que se instala sobre el techo de un vehículo para llevar maletas y otros bultos.",
+            "options": [
+              "Portaequipajes",
+              "Portavasos",
+              "Portavoz",
+              "Guardabarros"
+            ],
+            "answer": "Portaequipajes",
+            "explanation": "PORTA y EQUIPAJES forman PORTAEQUIPAJES, un soporte destinado a transportar equipaje.",
+            "hint": "La segunda pieza nombra lo que llevas de viaje.",
+            "fragments": [
+              "PORTA",
+              "EQUIPAJES",
+              "CORTA",
+              "VIDRIOS"
+            ],
+            "solutionParts": [
+              "PORTA",
+              "EQUIPAJES"
+            ]
+          },
+          {
+            "prompt": "Forma el nombre de la máquina que recorta la hierba de un jardín.",
+            "options": [
+              "Cortacésped",
+              "Quitanieves",
+              "Abrelatas",
+              "Limpiaparabrisas"
+            ],
+            "answer": "Cortacésped",
+            "explanation": "CORTA y CÉSPED forman CORTACÉSPED, la máquina usada para recortar la hierba.",
+            "hint": "La segunda pieza es el nombre de la superficie vegetal del jardín.",
+            "fragments": [
+              "CORTA",
+              "CÉSPED",
+              "ROMPE",
+              "VIDRIOS"
+            ],
+            "solutionParts": [
+              "CORTA",
+              "CÉSPED"
+            ]
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "puzzle": {
+        "id": "daily-2026-12-13",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Pistas para abrir los ojos",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "Me vas quitando capas y puedo hacerte llorar, aunque no te cuento nada triste. En la cocina suelen cortarme. ¿Qué soy?",
+            "options": [
+              "Una cebolla",
+              "Una patata",
+              "Una lechuga",
+              "Una nuez"
+            ],
+            "answer": "Una cebolla",
+            "explanation": "Al cortar una cebolla se liberan sustancias que irritan los ojos. Sus capas y ese efecto distinguen la respuesta.",
+            "hint": "Tengo capas superpuestas y un olor característico."
+          },
+          {
+            "prompt": "Uno dos filas de dientes al subir una pieza y las separo al bajarla. Suelo estar en chaquetas y bolsos. ¿Qué soy?",
+            "options": [
+              "Una cremallera",
+              "Un peine",
+              "Un cordón",
+              "Un botón"
+            ],
+            "answer": "Una cremallera",
+            "explanation": "El cursor de la cremallera une o separa sus dos filas de dientes. Un peine tiene dientes, pero no une dos bordes.",
+            "hint": "Mis dientes sirven para cerrar una abertura."
+          },
+          {
+            "prompt": "Sin hablar, ordeno detenerse o avanzar. Uso luces de colores para organizar el paso en un cruce. ¿Qué soy?",
+            "options": [
+              "Un semáforo",
+              "Una farola",
+              "Un intermitente",
+              "Un faro de costa"
+            ],
+            "answer": "Un semáforo",
+            "explanation": "El semáforo regula el tránsito mediante señales luminosas. La farola ilumina, pero no indica turnos de paso.",
+            "hint": "Mis colores tienen significados para quienes circulan."
+          },
+          {
+            "prompt": "Me quedo en la costa y hago señales de luz a quienes navegan. Soy una torre que ayuda a orientarse de noche. ¿Qué soy?",
+            "options": [
+              "Un faro",
+              "Una boya sin luz",
+              "Un campanario",
+              "Una antena"
+            ],
+            "answer": "Un faro",
+            "explanation": "Un faro costero emite señales luminosas que ayudan a los navegantes a reconocer la costa y orientarse.",
+            "hint": "Mi luz se ve desde el mar."
+          }
+        ],
+        "difficulty": "Fácil"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "puzzle": {
+        "id": "daily-2026-12-14",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Una aventura inesperada",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Un niño criado por sus tíos descubre que es mago y llega a una escuela donde busca una piedra capaz de producir un elixir de vida. ¿Qué película es?",
+            "options": [
+              "Harry Potter y la piedra filosofal",
+              "Las crónicas de Narnia: el león, la bruja y el armario",
+              "El aprendiz de brujo",
+              "Matilda"
+            ],
+            "answer": "Harry Potter y la piedra filosofal",
+            "explanation": "La búsqueda de la piedra filosofal corresponde a la primera aventura cinematográfica de Harry Potter en Hogwarts.",
+            "hint": "La escuela se llama Hogwarts."
+          },
+          {
+            "prompt": "Un niño esconde en su casa a un extraterrestre que quiere regresar a su hogar. Una bicicleta se eleva en una escena célebre. ¿Qué película es?",
+            "options": [
+              "E.T., el extraterrestre",
+              "Encuentros cercanos del tercer tipo",
+              "Lilo y Stitch",
+              "Mi amigo el gigante"
+            ],
+            "answer": "E.T., el extraterrestre",
+            "explanation": "Elliott ayuda a E.T. a regresar a casa. La bicicleta voladora es una de las imágenes más reconocibles de la película.",
+            "hint": "El niño protagonista se llama Elliott."
+          },
+          {
+            "prompt": "Un juego de mesa libera peligros de la selva en el mundo real. Sus jugadores deben terminar la partida para deshacer sus efectos. ¿Qué película es?",
+            "options": [
+              "Jumanji (1995)",
+              "Jumanji: bienvenidos a la jungla",
+              "Zathura",
+              "Noche en el museo"
+            ],
+            "answer": "Jumanji (1995)",
+            "explanation": "En Jumanji de 1995, las amenazas del juego aparecen fuera del tablero. En Bienvenidos a la jungla, los personajes entran en un videojuego.",
+            "hint": "Aquí el juego es un tablero, no una consola."
+          },
+          {
+            "prompt": "Una familia se va de viaje y deja por accidente a un niño en casa. Él prepara trampas para dos ladrones. ¿Qué película es?",
+            "options": [
+              "Solo en casa / Mi pobre angelito",
+              "Daniel el travieso",
+              "Matilda",
+              "Una noche de locos"
+            ],
+            "answer": "Solo en casa / Mi pobre angelito",
+            "explanation": "Kevin queda solo y defiende su casa con trampas en Home Alone, conocida con esos dos títulos en español.",
+            "hint": "El niño se llama Kevin."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "puzzle": {
+        "id": "daily-2026-12-15",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Busca la misma palabra para los dos contextos. Tienes tres errores para todo el reto.",
+        "title": "Conexiones de ciudad",
+        "dynamic": "bridge",
+        "activityLabel": "Completa",
+        "questions": [
+          {
+            "prompt": "Completa: Madrid es la ___ de España · invirtió su ___ en una empresa.",
+            "options": [
+              "Capital",
+              "Ciudad",
+              "Riqueza",
+              "Sede"
+            ],
+            "answer": "Capital",
+            "explanation": "Capital puede ser una ciudad sede del gobierno o el dinero y los recursos invertidos en una actividad.",
+            "hint": "La palabra cambia de género en estos dos usos: la primera y el segundo."
+          },
+          {
+            "prompt": "Completa: la ___ del río arrastró la rama · cortaron la ___ eléctrica.",
+            "options": [
+              "Corriente",
+              "Tensión",
+              "Energía",
+              "Ola"
+            ],
+            "answer": "Corriente",
+            "explanation": "Corriente nombra el movimiento del agua y el flujo de carga eléctrica.",
+            "hint": "En ambos contextos hay algo que fluye."
+          },
+          {
+            "prompt": "Completa: el barco llegó al ___ · conectó el cable al ___ USB.",
+            "options": [
+              "Puerto",
+              "Muelle",
+              "Canal",
+              "Enchufe"
+            ],
+            "answer": "Puerto",
+            "explanation": "Puerto puede designar una instalación para barcos o una conexión de un equipo informático.",
+            "hint": "El segundo contexto habla de una conexión informática."
+          },
+          {
+            "prompt": "Completa: cambió de ___ en la televisión · el agua avanzó por el ___ de riego.",
+            "options": [
+              "Canal",
+              "Programa",
+              "Cauce",
+              "Depósito"
+            ],
+            "answer": "Canal",
+            "explanation": "Canal puede ser una emisora de televisión o un conducto por el que circula agua.",
+            "hint": "Una palabra une las emisiones televisivas y el riego."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "puzzle": {
+        "id": "daily-2026-12-16",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "La consigna define la regla: elige la única opción que no la cumple.",
+        "title": "Una intención distinta",
+        "dynamic": "intruder",
+        "activityLabel": "El intruso",
+        "questions": [
+          {
+            "prompt": "Tres frases proponen algo. ¿Cuál rechaza una propuesta?",
+            "options": [
+              "Prefiero no participar esta vez.",
+              "¿Y si lo intentamos mañana?",
+              "Podríamos pedir otra opinión.",
+              "Te propongo cambiar el horario."
+            ],
+            "answer": "Prefiero no participar esta vez.",
+            "explanation": "Prefiero no participar expresa una negativa. Las demás plantean una acción posible.",
+            "hint": "Busca la frase que decide no hacer algo."
+          },
+          {
+            "prompt": "Tres frases expresan una condición necesaria para entrar. ¿Cuál permite entrar sin condición?",
+            "options": [
+              "Puedes entrar sin presentar nada.",
+              "Solo entras si tienes invitación.",
+              "Para entrar necesitas una entrada.",
+              "El acceso requiere identificación."
+            ],
+            "answer": "Puedes entrar sin presentar nada.",
+            "explanation": "Sin presentar nada elimina el requisito en esa frase. Las otras tres indican algo que se debe tener o mostrar.",
+            "hint": "La respuesta no exige ningún requisito."
+          },
+          {
+            "prompt": "Tres frases muestran que alguien desconoce la respuesta. ¿Cuál muestra que la conoce?",
+            "options": [
+              "Tengo la respuesta y puedo explicarla.",
+              "No sé qué contestar.",
+              "Todavía no conozco la solución.",
+              "No tengo idea de cómo se resuelve."
+            ],
+            "answer": "Tengo la respuesta y puedo explicarla.",
+            "explanation": "Tener la respuesta y poder explicarla expresa conocimiento. Las otras frases reconocen desconocimiento.",
+            "hint": "Busca una afirmación positiva de conocimiento."
+          },
+          {
+            "prompt": "Tres frases avisan de que un hecho ya ocurrió. ¿Cuál lo sitúa en el futuro?",
+            "options": [
+              "Mañana entregaremos el paquete.",
+              "Ayer entregamos el paquete.",
+              "El paquete llegó esta mañana.",
+              "Ya hemos recibido el paquete."
+            ],
+            "answer": "Mañana entregaremos el paquete.",
+            "explanation": "Mañana y el verbo entregaremos sitúan la entrega después del momento de hablar. Las otras frases presentan hechos pasados.",
+            "hint": "Una palabra indica el día siguiente."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "puzzle": {
+        "id": "daily-2026-12-17",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Lo que hacen por ti",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "No guardo tu cara, pero te la devuelvo mientras estás delante de mí. Si te vas, dejo de mostrarte. ¿Qué soy?",
+            "options": [
+              "Un espejo",
+              "Una fotografía",
+              "Un retrato",
+              "Un álbum"
+            ],
+            "answer": "Un espejo",
+            "explanation": "El espejo refleja la luz de lo que tiene delante. Una fotografía conserva una imagen aunque la persona se vaya.",
+            "hint": "Mi imagen cambia al mismo tiempo que tú."
+          },
+          {
+            "prompt": "Mi aguja busca el norte y no sirve para coser. Me llevas para orientarte aunque no haya señal de teléfono. ¿Qué soy?",
+            "options": [
+              "Una brújula magnética",
+              "Un reloj de agujas",
+              "Un barómetro",
+              "Un podómetro"
+            ],
+            "answer": "Una brújula magnética",
+            "explanation": "La aguja imantada de una brújula se orienta con el campo magnético terrestre. No necesita conexión telefónica.",
+            "hint": "La N de mi esfera señala un punto cardinal."
+          },
+          {
+            "prompt": "Soy una habitación que cambia de piso sin salir del edificio. Entras, pulsas un botón y te llevo arriba. ¿Qué soy?",
+            "options": [
+              "Un ascensor",
+              "Un pasillo",
+              "Una habitación de hotel",
+              "Una escalera fija"
+            ],
+            "answer": "Un ascensor",
+            "explanation": "La cabina de un ascensor se desplaza entre plantas del edificio. El botón permite elegir el destino.",
+            "hint": "El espacio donde viajas se llama cabina."
+          },
+          {
+            "prompt": "Atraigo un clip de hierro sin pegamento y puedo sujetarlo sin tocarlo con la mano. No atraigo igual una pieza de madera. ¿Qué soy?",
+            "options": [
+              "Un imán",
+              "Una goma de borrar",
+              "Una lupa",
+              "Una ventosa"
+            ],
+            "answer": "Un imán",
+            "explanation": "Un imán atrae materiales ferromagnéticos, como el hierro del clip. La madera no responde del mismo modo.",
+            "hint": "La pista decisiva es el material del clip."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "puzzle": {
+        "id": "daily-2026-12-18",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Realidades que engañan",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Una pasajera de primera clase y un joven artista se enamoran en el viaje inaugural de un transatlántico que choca con un iceberg. ¿Qué película es?",
+            "options": [
+              "Titanic",
+              "Poseidón",
+              "La vida de Pi",
+              "Pearl Harbor"
+            ],
+            "answer": "Titanic",
+            "explanation": "Jack y Rose se conocen a bordo del Titanic. El iceberg y el viaje inaugural distinguen la historia de otros desastres marítimos.",
+            "hint": "Los protagonistas se llaman Jack y Rose."
+          },
+          {
+            "prompt": "Un programador descubre que la vida cotidiana es una simulación controlada por máquinas. Le ofrecen elegir entre una pastilla roja y otra azul. ¿Qué película es?",
+            "options": [
+              "Matrix",
+              "The Truman Show",
+              "El origen / Inception",
+              "Avatar"
+            ],
+            "answer": "Matrix",
+            "explanation": "Neo descubre la simulación llamada Matrix. Las pastillas representan su elección entre conocer esa realidad o seguir ignorándola.",
+            "hint": "El protagonista es conocido como Neo."
+          },
+          {
+            "prompt": "Un especialista entra en sueños para obtener secretos. Esta vez recibe el encargo de implantar una idea, usando sueños dentro de otros sueños. ¿Qué película es?",
+            "options": [
+              "El origen / Inception",
+              "Matrix",
+              "Memento",
+              "Doctor Strange"
+            ],
+            "answer": "El origen / Inception",
+            "explanation": "Cobb y su equipo intentan implantar una idea en la mente de una persona mediante niveles de sueños.",
+            "hint": "La misión consiste en introducir una idea, no solo robarla."
+          },
+          {
+            "prompt": "La Tierra pierde su capacidad de alimentar a la humanidad. Un antiguo piloto cruza un agujero de gusano para buscar un nuevo hogar entre las estrellas. ¿Qué película es?",
+            "options": [
+              "Interestelar",
+              "Gravity",
+              "Marte / Misión rescate",
+              "Apolo 13"
+            ],
+            "answer": "Interestelar",
+            "explanation": "Cooper participa en una misión para encontrar un planeta habitable en Interestelar. La búsqueda ocurre más allá de un agujero de gusano.",
+            "hint": "El astronauta deja atrás a su hija Murph."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "puzzle": {
+        "id": "daily-2026-12-19",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Busca la misma palabra para los dos contextos. Tienes tres errores para todo el reto.",
+        "title": "Palabras que cambian de sitio",
+        "dynamic": "bridge",
+        "activityLabel": "Completa",
+        "questions": [
+          {
+            "prompt": "Completa: reparó la ___ de pesca · conectó el portátil a la ___ local.",
+            "options": [
+              "Red",
+              "Malla",
+              "Antena",
+              "Cuerda"
+            ],
+            "answer": "Red",
+            "explanation": "Red puede ser una malla para pescar o un conjunto de dispositivos conectados.",
+            "hint": "La informática toma una palabra que también usan los pescadores."
+          },
+          {
+            "prompt": "Completa: pasó el hilo por el ___ de la aguja · el ___ del huracán estaba en calma.",
+            "options": [
+              "Ojo",
+              "Centro",
+              "Agujero",
+              "Núcleo"
+            ],
+            "answer": "Ojo",
+            "explanation": "El ojo de una aguja es el orificio para el hilo. El ojo de un huracán es su región central.",
+            "hint": "La misma palabra también nombra un órgano de la vista."
+          },
+          {
+            "prompt": "Completa: apoyó el codo en el ___ del sillón · cruzaron un ___ del río.",
+            "options": [
+              "Brazo",
+              "Respaldo",
+              "Cauce",
+              "Tramo"
+            ],
+            "answer": "Brazo",
+            "explanation": "Brazo puede nombrar un apoyo lateral del sillón o una parte de un río que se separa del curso principal.",
+            "hint": "Ambos sentidos usan el nombre de una extremidad."
+          },
+          {
+            "prompt": "Completa: el perro movió la ___ · esperaron en la ___ para entrar.",
+            "options": [
+              "Cola",
+              "Fila",
+              "Pata",
+              "Puerta"
+            ],
+            "answer": "Cola",
+            "explanation": "Cola puede ser una parte del cuerpo de un animal o una fila de personas que esperan turno.",
+            "hint": "El segundo contexto equivale a fila."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "puzzle": {
+        "id": "daily-2026-12-20",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Pequeñas cosas, grandes pistas",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "Me gasto mientras hago desaparecer lo que escribiste con lápiz. No necesito tinta para corregir. ¿Qué soy?",
+            "options": [
+              "Una goma de borrar",
+              "Un sacapuntas",
+              "Un bolígrafo",
+              "Una regla"
+            ],
+            "answer": "Una goma de borrar",
+            "explanation": "La goma de borrar retira el grafito del papel y se desgasta durante el uso. El sacapuntas afila, pero no borra el papel.",
+            "hint": "Mi trabajo empieza después de una marca de grafito."
+          },
+          {
+            "prompt": "Tengo días contados y meses ordenados. Me consultas para saber en qué fecha cae una celebración. ¿Qué soy?",
+            "options": [
+              "Un calendario",
+              "Un cronómetro",
+              "Una agenda sin fechas",
+              "Un reloj de arena"
+            ],
+            "answer": "Un calendario",
+            "explanation": "El calendario organiza días, semanas y meses. Permite ubicar una celebración en una fecha.",
+            "hint": "No mido cuánto tarda algo: organizo fechas."
+          },
+          {
+            "prompt": "Quedo en la arena después de que pasa tu pie. Puedo mostrar por dónde fuiste aunque ya no estés. ¿Qué soy?",
+            "options": [
+              "Una huella",
+              "Una sombra",
+              "Un reflejo",
+              "Un eco"
+            ],
+            "answer": "Una huella",
+            "explanation": "Una huella conserva la marca de un paso sobre una superficie. Puede permanecer cuando la persona ya se ha ido.",
+            "hint": "Soy una marca física que queda atrás."
+          },
+          {
+            "prompt": "Me abres en forma de semicírculo y me mueves con la mano. No enfrío el aire: lo pongo en movimiento cerca de tu cara. ¿Qué soy?",
+            "options": [
+              "Un abanico plegable",
+              "Un paraguas",
+              "Una persiana",
+              "Un termostato"
+            ],
+            "answer": "Un abanico plegable",
+            "explanation": "El abanico plegable se despliega y mueve aire mediante el movimiento de la mano. No funciona como un aparato de refrigeración.",
+            "hint": "Puedo cerrarme juntando mis varillas."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "puzzle": {
+        "id": "daily-2026-12-21",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Deseos y mundos imposibles",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Un niño pide ser mayor ante una máquina de feria y despierta con cuerpo de adulto. Conserva su manera infantil de ver el mundo. ¿Qué película es?",
+            "options": [
+              "Big / Quisiera ser grande",
+              "13 Going on 30 / Si tuviera 30",
+              "Ponte en mi lugar / Un viernes de locos",
+              "17 otra vez"
+            ],
+            "answer": "Big / Quisiera ser grande",
+            "explanation": "En Big, Josh hace un deseo ante la máquina Zoltar y despierta convertido físicamente en adulto.",
+            "hint": "La máquina que concede el deseo se llama Zoltar."
+          },
+          {
+            "prompt": "Un niño de familia humilde encuentra un billete dorado que le permite visitar la fábrica de un fabricante de dulces muy excéntrico. ¿Qué película protagonizada por Johnny Depp es?",
+            "options": [
+              "Charlie y la fábrica de chocolate",
+              "Wonka",
+              "Matilda",
+              "El expreso polar"
+            ],
+            "answer": "Charlie y la fábrica de chocolate",
+            "explanation": "Johnny Depp interpreta a Willy Wonka en la adaptación de Charlie y la fábrica de chocolate de 2005. La pista del actor distingue esta versión.",
+            "hint": "Charlie es uno de los niños invitados."
+          },
+          {
+            "prompt": "Una niña llega por un tornado a un mundo fantástico. Sigue un camino de baldosas amarillas junto a un espantapájaros, un hombre de hojalata y un león. ¿Qué película es?",
+            "options": [
+              "El mago de Oz",
+              "Alicia en el país de las maravillas",
+              "Dentro del laberinto",
+              "La historia interminable"
+            ],
+            "answer": "El mago de Oz",
+            "explanation": "Dorothy sigue el camino amarillo para buscar al mago de Oz. Sus tres compañeros hacen inequívoca la pista.",
+            "hint": "La niña quiere volver a Kansas."
+          },
+          {
+            "prompt": "Una niñera llega volando con un paraguas a la casa de la familia Banks. Una bolsa parece guardar mucho más de lo que cabe en ella. ¿Qué película original de 1964 es?",
+            "options": [
+              "Mary Poppins",
+              "El regreso de Mary Poppins",
+              "La niñera mágica",
+              "Sonrisas y lágrimas / La novicia rebelde"
+            ],
+            "answer": "Mary Poppins",
+            "explanation": "Mary Poppins presenta a la niñera mágica de los niños Banks. El año y la palabra original distinguen la primera película de su continuación.",
+            "hint": "La protagonista trabaja como niñera de Jane y Michael Banks."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "puzzle": {
+        "id": "daily-2026-12-22",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Busca la misma palabra para los dos contextos. Tienes tres errores para todo el reto.",
+        "title": "Una palabra encaja dos veces",
+        "dynamic": "bridge",
+        "activityLabel": "Completa",
+        "questions": [
+          {
+            "prompt": "Completa: el barco atracó en el ___ · el bolígrafo tiene un ___ que se comprime.",
+            "options": [
+              "Muelle",
+              "Puerto",
+              "Resorte",
+              "Motor"
+            ],
+            "answer": "Muelle",
+            "explanation": "Muelle nombra una construcción donde atracan embarcaciones y una pieza elástica que recupera su forma.",
+            "hint": "La segunda pista describe un resorte."
+          },
+          {
+            "prompt": "Completa: cometió una ___ de ortografía · notaron la ___ de agua.",
+            "options": [
+              "Falta",
+              "Error",
+              "Escasez",
+              "Pérdida"
+            ],
+            "answer": "Falta",
+            "explanation": "Falta puede significar un error o la ausencia de algo necesario.",
+            "hint": "La primera es una equivocación; la segunda, una carencia."
+          },
+          {
+            "prompt": "Completa: decidió estudiar ___ · se lesionó el brazo ___.",
+            "options": [
+              "Derecho",
+              "Medicina",
+              "Izquierdo",
+              "Leyes"
+            ],
+            "answer": "Derecho",
+            "explanation": "Derecho es el campo de estudio de las normas jurídicas; derecho también indica el lado opuesto al izquierdo.",
+            "hint": "La misma forma funciona como nombre de una disciplina y como adjetivo."
+          },
+          {
+            "prompt": "Completa: visitaron un ___ militar · soplaba un viento muy ___.",
+            "options": [
+              "Fuerte",
+              "Castillo",
+              "Intenso",
+              "Cuartel"
+            ],
+            "answer": "Fuerte",
+            "explanation": "Fuerte puede ser una construcción defensiva o un adjetivo que indica intensidad.",
+            "hint": "Busca una palabra que pueda nombrar un edificio y describir el viento."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "puzzle": {
+        "id": "daily-2026-12-23",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "La última pista decide",
+        "dynamic": "trivia",
+        "activityLabel": "Adivinanzas",
+        "questions": [
+          {
+            "prompt": "Cada vez que me afilas, me haces más corto para que pueda seguir dejando palabras en el papel. Mi centro suele ser de grafito. ¿Qué soy?",
+            "options": [
+              "Un lápiz",
+              "Una pluma",
+              "Un marcador",
+              "Un pincel"
+            ],
+            "answer": "Un lápiz",
+            "explanation": "Al afilar un lápiz se retira parte de la madera y del grafito, por lo que se acorta mientras recupera la punta.",
+            "hint": "Necesito punta, pero no tinta."
+          },
+          {
+            "prompt": "Me quedo entre dos páginas para que puedas cerrar el libro sin perder el lugar. No necesito doblar ninguna hoja. ¿Qué soy?",
+            "options": [
+              "Un marcapáginas",
+              "Una portada",
+              "Un índice",
+              "Un lomo"
+            ],
+            "answer": "Un marcapáginas",
+            "explanation": "El marcapáginas señala físicamente el punto donde se interrumpió la lectura. El índice enumera contenidos, pero no marca ese punto.",
+            "hint": "Mi posición cambia según avanzas en la lectura."
+          },
+          {
+            "prompt": "Tengo seis caras y no expreso ninguna emoción. En mi versión habitual, los puntos de dos caras opuestas suman siete. ¿Qué soy?",
+            "options": [
+              "Un dado de juego",
+              "Una moneda",
+              "Una ficha de dominó",
+              "Un tablero"
+            ],
+            "answer": "Un dado de juego",
+            "explanation": "El dado cúbico habitual tiene seis caras numeradas del uno al seis; los números de caras opuestas suman siete.",
+            "hint": "Se me lanza para obtener un resultado al azar."
+          },
+          {
+            "prompt": "Soy una tecla larga y dejo un hueco entre dos palabras. Si no me pulsas, puedenquedarpegadas. ¿Qué soy?",
+            "options": [
+              "La barra espaciadora",
+              "La tecla de retroceso",
+              "La tecla de mayúsculas",
+              "La tecla de escape"
+            ],
+            "answer": "La barra espaciadora",
+            "explanation": "La barra espaciadora introduce espacios entre palabras. Retroceso elimina caracteres y no cumple esa función.",
+            "hint": "No escribo una letra visible: separo lo escrito."
+          }
+        ],
+        "difficulty": "Media"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "puzzle": {
+        "id": "daily-2026-12-24",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "groups": [],
+        "instructions": "Lee todas las pistas y elige la opción que las cumple. Tienes tres errores para todo el reto.",
+        "title": "Héroes fuera de lo común",
+        "dynamic": "trivia",
+        "activityLabel": "Cine",
+        "questions": [
+          {
+            "prompt": "Un panda que trabaja en el negocio de comida de su padre es elegido Guerrero Dragón, aunque al principio no sabe combatir. ¿Qué película es?",
+            "options": [
+              "Kung Fu Panda",
+              "Red",
+              "Zootopia / Zootrópolis",
+              "Madagascar"
+            ],
+            "answer": "Kung Fu Panda",
+            "explanation": "Po es el panda elegido para convertirse en Guerrero Dragón. Su entusiasmo por las artes marciales forma parte de la historia.",
+            "hint": "El panda protagonista se llama Po."
+          },
+          {
+            "prompt": "Una pez con problemas de memoria empieza a recordar a sus padres y emprende un viaje para encontrarlos, ayudada por Marlin y Nemo. ¿Qué película es?",
+            "options": [
+              "Buscando a Dory",
+              "Buscando a Nemo",
+              "Ponyo",
+              "El espantatiburones"
+            ],
+            "answer": "Buscando a Dory",
+            "explanation": "En Buscando a Dory, la búsqueda central es la de los padres de Dory. En Buscando a Nemo se busca al hijo de Marlin.",
+            "hint": "Ahora la persona buscada no es Nemo."
+          },
+          {
+            "prompt": "Una joven navegante se une al semidiós Maui para devolver el corazón de Te Fiti y ayudar a su isla. ¿Qué película es?",
+            "options": [
+              "Vaiana / Moana",
+              "Raya y el último dragón",
+              "Lilo y Stitch",
+              "Pocahontas"
+            ],
+            "answer": "Vaiana / Moana",
+            "explanation": "La protagonista cruza el océano con Maui para devolver el corazón de Te Fiti. Vaiana y Moana son títulos regionales de la misma película.",
+            "hint": "Maui lleva un anzuelo mágico."
+          },
+          {
+            "prompt": "Una joven ocupa el lugar de su padre como prisionera en un castillo. Allí una rosa encantada marca el tiempo que queda para romper una maldición. ¿Qué película es?",
+            "options": [
+              "La bella y la bestia",
+              "La bella durmiente",
+              "Cenicienta",
+              "Blancanieves y los siete enanitos"
+            ],
+            "answer": "La bella y la bestia",
+            "explanation": "Bella llega al castillo de la Bestia. La rosa encantada está vinculada al plazo para romper el hechizo.",
+            "hint": "La protagonista se llama Bella."
+          }
+        ],
+        "difficulty": "Media"
+      }
     }
   ]
 }

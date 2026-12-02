@@ -94,51 +94,64 @@
   {
     "id": "puzzle-03",
     "order": 3,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "novato",
-    "title": "Curiosidades cotidianas",
+    "title": "Adivina quién soy",
     "difficulty": "Fácil",
     "groups": [],
     "dynamic": "trivia",
     "questions": [
       {
-        "prompt": "¿Qué instrumento mide la temperatura?",
+        "prompt": "Tengo dientes, pero no muerdo. Paso por tu pelo y lo dejo en orden. ¿Qué soy?",
         "options": [
-          "Termómetro",
-          "Barómetro",
-          "Brújula",
-          "Cronómetro"
+          "Un peine",
+          "Un tenedor",
+          "Una cremallera",
+          "Un serrucho"
         ],
-        "answer": "Termómetro",
-        "explanation": "El termómetro mide temperatura; el barómetro, presión.",
-        "hint": "Su nombre comienza con una raíz relacionada con el calor."
+        "answer": "Un peine",
+        "explanation": "Los dientes del peine separan y ordenan el pelo. Las otras opciones tienen dientes, pero no cumplen la segunda pista.",
+        "hint": "No basta con tener dientes: piensa para qué se usan."
       },
       {
-        "prompt": "¿Qué planeta habitamos?",
+        "prompt": "Tengo hojas, pero no ramas; lomo, pero no huesos. Puedes abrirme sin hacerme daño. ¿Qué soy?",
         "options": [
-          "Tierra",
-          "Marte",
-          "Venus",
-          "Saturno"
+          "Un libro",
+          "Un árbol",
+          "Un armario",
+          "Un paraguas"
         ],
-        "answer": "Tierra",
-        "explanation": "Nuestro planeta es la Tierra.",
-        "hint": "Es el tercer planeta desde el Sol."
+        "answer": "Un libro",
+        "explanation": "Un libro tiene hojas y lomo. Las pistas usan nombres de sus partes con sentidos distintos de los de una planta y un animal.",
+        "hint": "Hojas y lomo tienen aquí sentidos distintos de los de una planta y un animal."
       },
       {
-        "prompt": "¿Cuál de estos animales es un mamífero?",
+        "prompt": "Cuanto más seco, más mojada quedo. Después de la ducha me buscas. ¿Qué soy?",
         "options": [
-          "Delfín",
-          "Tiburón",
-          "Pulpo",
-          "Sardina"
+          "Una toalla",
+          "Una esponja de baño",
+          "Una cortina",
+          "Una jabonera"
         ],
-        "answer": "Delfín",
-        "explanation": "El delfín respira aire y alimenta a sus crías con leche.",
-        "hint": "Vivir en el agua no implica ser un pez."
+        "answer": "Una toalla",
+        "explanation": "Seco es aquí una forma del verbo secar: la toalla absorbe el agua al secarte y acaba mojada.",
+        "hint": "Lee «seco» como una acción que realiza quien habla."
+      },
+      {
+        "prompt": "No tengo boca, pero repito lo que dices. En una montaña puedo devolverte la voz. ¿Qué soy?",
+        "options": [
+          "El eco",
+          "El viento",
+          "El silencio",
+          "El trueno"
+        ],
+        "answer": "El eco",
+        "explanation": "El eco es la repetición de un sonido al reflejarse. No inventa una voz: devuelve la tuya.",
+        "hint": "La clave es que repite un sonido que ya se produjo."
       }
     ],
-    "instructions": "Lee la pregunta en su contexto y elige una respuesta."
+    "instructions": "Lee todas las pistas y elige la respuesta que las cumple. Tienes tres errores para todo el reto.",
+    "activityLabel": "Adivinanzas"
   },
   {
     "id": "puzzle-04",
@@ -485,43 +498,58 @@
   {
     "id": "puzzle-11",
     "order": 11,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "ingenioso",
-    "title": "Lee el mercado",
-    "difficulty": "Media",
+    "title": "Lee lo que ves",
+    "difficulty": "Fácil",
     "groups": [],
     "dynamic": "visual",
     "questions": [
       {
-        "prompt": "En el cartel del mercado, ¿qué producto cuesta menos por kilo?",
+        "prompt": "Une los dos bloques de izquierda a derecha. ¿Qué palabra aparece?",
         "options": [
-          "Manzanas",
-          "Peras",
-          "Naranjas",
-          "Uvas"
+          "Soldado",
+          "Soleado",
+          "Salado",
+          "Soltado"
         ],
-        "answer": "Naranjas",
-        "explanation": "Naranjas cuesta 2 por kilo: es el menor precio de la tabla.",
-        "hint": "Compara las cifras de la columna Precio.",
-        "imageSource": "market_board.png",
-        "imageDescription": "Cartel: precio por kilo. Manzanas 4; peras 3; naranjas 2; uvas 5. Precios en unidades monetarias."
+        "answer": "Soldado",
+        "explanation": "SOL + DADO forma SOLDADO. La segunda parte es DADO, no una terminación parecida.",
+        "hint": "Une las letras sin añadir ni quitar ninguna.",
+        "imageSource": "rebus_soldado_board.png",
+        "imageDescription": "Dos bloques de izquierda a derecha: SOL y DADO, separados por un signo más."
       },
       {
-        "prompt": "¿Cuánto cuestan dos kilos de peras según el cartel?",
+        "prompt": "Une los tres bloques en el orden mostrado. ¿Qué palabra aparece?",
         "options": [
-          "6",
-          "3",
-          "5",
-          "8"
+          "Coliflor",
+          "Colibrí",
+          "Colorido",
+          "Florista"
         ],
-        "answer": "6",
-        "explanation": "Cada kilo de peras cuesta 3; dos kilos cuestan 6.",
-        "hint": "Multiplica el precio por dos.",
-        "imageSource": "market_board.png",
-        "imageDescription": "Cartel: precio por kilo. Manzanas 4; peras 3; naranjas 2; uvas 5. Precios en unidades monetarias."
+        "answer": "Coliflor",
+        "explanation": "COL + I + FLOR forma COLIFLOR. La letra central conecta los otros dos bloques.",
+        "hint": "La I del centro también forma parte de la respuesta.",
+        "imageSource": "rebus_coliflor_board.png",
+        "imageDescription": "Tres bloques de izquierda a derecha: COL, I y FLOR, separados por signos más."
+      },
+      {
+        "prompt": "Une los dos bloques. ¿Qué nombre de planta aparece?",
+        "options": [
+          "Girasol",
+          "Gladiolo",
+          "Geranio",
+          "Glicina"
+        ],
+        "answer": "Girasol",
+        "explanation": "GIRA + SOL forma GIRASOL. La respuesta se construye con todos los segmentos, en orden.",
+        "hint": "Conserva el orden de las dos partes.",
+        "imageSource": "rebus_girasol_board.png",
+        "imageDescription": "Dos bloques de izquierda a derecha: GIRA y SOL, separados por un signo más."
       }
     ],
-    "instructions": "Observa toda la imagen o escucha su descripción y responde usando los datos mostrados."
+    "instructions": "La imagen también se lee. Combina sus bloques para descubrir una palabra.",
+    "activityLabel": "Jeroglíficos"
   },
   {
     "id": "puzzle-12",
@@ -675,51 +703,64 @@
   {
     "id": "puzzle-15",
     "order": 15,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "ingenioso",
-    "title": "Palabras y relatos",
+    "title": "Una película, cuatro pistas",
     "difficulty": "Media",
     "groups": [],
     "dynamic": "trivia",
     "questions": [
       {
-        "prompt": "«Nadie me vio entrar», cuenta la protagonista. ¿Quién narra esta frase?",
+        "prompt": "Dos juguetes rivales: uno lleva sombrero de vaquero y el otro cree ser un guardián espacial. Deben aprender a colaborar. ¿Qué película es?",
         "options": [
-          "Un personaje que participa",
-          "Una voz ajena a los hechos",
-          "El editor del libro",
-          "Un lector externo"
+          "Toy Story",
+          "Shrek",
+          "Cars",
+          "Los Increíbles"
         ],
-        "answer": "Un personaje que participa",
-        "explanation": "Me y la primera persona de cuenta propia indican que quien narra participa en los hechos.",
-        "hint": "Fíjate en el pronombre me."
+        "answer": "Toy Story",
+        "explanation": "Woody y Buzz Lightyear son los juguetes protagonistas de Toy Story. La rivalidad inicial da paso a la amistad.",
+        "hint": "Los protagonistas pertenecen a un niño llamado Andy."
       },
       {
-        "prompt": "En «El agua era escasa, así que la repartieron con cuidado», escasa significa…",
+        "prompt": "Un pez payaso cruza el océano para encontrar a su hijo. Lo acompaña una pez con problemas de memoria. ¿Qué película es?",
         "options": [
-          "Insuficiente o poca",
-          "Muy fría",
-          "Difícil de ver",
-          "De sabor intenso"
+          "Buscando a Nemo",
+          "Buscando a Dory",
+          "El espantatiburones",
+          "La sirenita"
         ],
-        "answer": "Insuficiente o poca",
-        "explanation": "El reparto cuidadoso permite inferir que había poca agua.",
-        "hint": "La segunda parte explica por qué había que administrarla."
+        "answer": "Buscando a Nemo",
+        "explanation": "En Buscando a Nemo, Marlin busca a su hijo Nemo acompañado por Dory. En Buscando a Dory, la búsqueda central es la de la familia de ella.",
+        "hint": "El padre se llama Marlin."
       },
       {
-        "prompt": "¿Qué frase pregunta por la causa de algo?",
+        "prompt": "Un parque exhibe dinosaurios vivos. Un fallo en la seguridad convierte la visita en una huida. ¿Qué película inicia esta historia?",
         "options": [
-          "¿Por qué cerraron la puerta?",
-          "Porque hacía frío.",
-          "La puerta quedó cerrada.",
-          "¡Qué puerta tan grande!"
+          "Jurassic Park / Parque Jurásico",
+          "King Kong",
+          "Godzilla",
+          "La era de hielo"
         ],
-        "answer": "¿Por qué cerraron la puerta?",
-        "explanation": "Por qué, separado y con tilde, introduce la pregunta por una causa. Porque introduce una explicación.",
-        "hint": "Busca una pregunta que pueda responderse con porque."
+        "answer": "Jurassic Park / Parque Jurásico",
+        "explanation": "Jurassic Park presenta el parque de dinosaurios de John Hammond. El fallo de los sistemas deja a los visitantes expuestos.",
+        "hint": "El parque está en la isla Nublar."
+      },
+      {
+        "prompt": "Un ogro quiere recuperar su pantano. Un burro parlante se une a él para rescatar a una princesa. ¿Qué película es?",
+        "options": [
+          "Shrek",
+          "Enredados",
+          "La bella y la bestia",
+          "Valiente"
+        ],
+        "answer": "Shrek",
+        "explanation": "Shrek acepta rescatar a Fiona para recuperar la tranquilidad de su pantano. Su compañero es un burro que habla.",
+        "hint": "La princesa se llama Fiona."
       }
     ],
-    "instructions": "Lee la pregunta en su contexto y elige una respuesta."
+    "instructions": "Reconoce cada película por su historia. Los títulos alternativos van juntos en una misma opción.",
+    "activityLabel": "Cine"
   },
   {
     "id": "puzzle-16",
@@ -869,51 +910,64 @@
   {
     "id": "puzzle-19",
     "order": 19,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "experto",
-    "title": "Ciencia en pocas palabras",
+    "title": "Palabras con doble vida",
     "difficulty": "Media",
     "groups": [],
     "dynamic": "trivia",
     "questions": [
       {
-        "prompt": "«Al enfriarse, el vapor formó gotas en el vidrio». ¿Qué cambio se describe?",
+        "prompt": "En mí hay ciudades sin casas, ríos sin agua y caminos que nadie puede pisar. Me despliegas para orientarte. ¿Qué soy?",
         "options": [
-          "De gas a líquido",
-          "De líquido a gas",
-          "De sólido a gas",
-          "De líquido a sólido"
+          "Un mapa",
+          "Una maqueta",
+          "Un paisaje",
+          "Una brújula"
         ],
-        "answer": "De gas a líquido",
-        "explanation": "El texto parte de vapor y termina en gotas: describe condensación.",
-        "hint": "Sigue el estado inicial y el final."
+        "answer": "Un mapa",
+        "explanation": "El mapa representa ciudades, ríos y caminos mediante signos. No contiene los lugares reales; por eso sus ríos no llevan agua.",
+        "hint": "Los lugares aparecen representados sobre una superficie."
       },
       {
-        "prompt": "«La planta recibió menos luz, aunque conservó la misma cantidad de agua». ¿Qué factor cambió?",
+        "prompt": "Me puedes romper sin tocarme y cumplir sin llevarme en las manos. Si no haces lo que dijiste, me faltas. ¿Qué soy?",
         "options": [
-          "La iluminación",
-          "El riego",
-          "La cantidad de tierra",
-          "El tamaño de la maceta"
+          "Tu palabra",
+          "Un vaso",
+          "Una cuerda",
+          "Un reloj"
         ],
-        "answer": "La iluminación",
-        "explanation": "El contraste menos luz / misma agua identifica el factor modificado.",
-        "hint": "No confundas lo que cambia con lo que permanece."
+        "answer": "Tu palabra",
+        "explanation": "Dar la palabra es comprometerse. Romperla o faltar a ella significa incumplir ese compromiso.",
+        "hint": "Piensa en una promesa."
       },
       {
-        "prompt": "«El recipiente era hermético; por eso no entró aire». ¿Qué significa hermético aquí?",
+        "prompt": "Puedo ser de salida, de vista o de encuentro. No soy una palabra larga, pero cierro una oración. ¿Qué soy?",
         "options": [
-          "Cerrado de modo que no deja pasar aire",
-          "Transparente",
-          "Abierto por arriba",
-          "Resistente al calor"
+          "Un punto",
+          "Un lugar",
+          "Un final",
+          "Un paso"
         ],
-        "answer": "Cerrado de modo que no deja pasar aire",
-        "explanation": "La consecuencia no entró aire permite deducir el significado en esta frase.",
-        "hint": "La explicación está después de por eso."
+        "answer": "Un punto",
+        "explanation": "Punto de salida, punto de vista y punto de encuentro son expresiones habituales. El punto también cierra una oración.",
+        "hint": "La última pista habla de un signo de puntuación."
+      },
+      {
+        "prompt": "Si me nombras en voz alta, dejo de existir durante ese instante. ¿Qué soy?",
+        "options": [
+          "El silencio",
+          "El secreto",
+          "El sueño",
+          "El olvido"
+        ],
+        "answer": "El silencio",
+        "explanation": "Pronunciar una palabra produce sonido y rompe el silencio. Un secreto puede nombrarse sin revelar su contenido.",
+        "hint": "Lo que desaparece depende del sonido, no de lo que cuentes."
       }
     ],
-    "instructions": "Lee la pregunta en su contexto y elige una respuesta."
+    "instructions": "Busca la palabra que encaja con todos los sentidos. No te quedes con la primera asociación.",
+    "activityLabel": "Adivinanzas"
   },
   {
     "id": "puzzle-20",
@@ -1247,43 +1301,58 @@
   {
     "id": "puzzle-26",
     "order": 26,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "granMaestro",
-    "title": "Dos condiciones, un recorrido",
-    "difficulty": "Difícil",
+    "title": "La posición es la pista",
+    "difficulty": "Media",
     "groups": [],
     "dynamic": "visual",
     "questions": [
       {
-        "prompt": "En el plano, la ruta accesible empieza por la Biblioteca y evita la Escalera. ¿Qué recorrido llega al Museo?",
+        "prompt": "¿Qué expresión representa la posición de TÚ en este esquema?",
         "options": [
-          "Inicio → Biblioteca → Parque → Museo",
-          "Inicio → Escalera → Museo",
-          "Inicio → Biblioteca → Inicio",
-          "Museo → Escalera → Inicio"
+          "Estar entre la espada y la pared",
+          "Dar en el clavo",
+          "Tirar la toalla",
+          "Irse por las ramas"
         ],
-        "answer": "Inicio → Biblioteca → Parque → Museo",
-        "explanation": "La ruta verde pasa por Biblioteca y Parque; la roja usa una escalera. La consigna exige ambas condiciones.",
-        "hint": "Sigue la línea verde desde Inicio.",
-        "imageSource": "route_board.png",
-        "imageDescription": "Plano con dos rutas. Ruta accesible verde: Inicio, Biblioteca, Parque, Museo. Ruta roja: Inicio, Escalera, Museo. No hay otras conexiones dibujadas."
+        "answer": "Estar entre la espada y la pared",
+        "explanation": "TÚ está situado entre ESPADA y PARED. La expresión describe una situación en la que resulta difícil elegir o escapar.",
+        "hint": "Fíjate en lo que hay a cada lado de TÚ.",
+        "imageSource": "rebus_espada_board.png",
+        "imageDescription": "Tres bloques en una fila: ESPADA a la izquierda, TÚ en el centro y PARED a la derecha."
       },
       {
-        "prompt": "La Biblioteca está cerrada y la Escalera no se puede usar. Según el plano, ¿queda una ruta dibujada desde Inicio al Museo?",
+        "prompt": "¿Qué expresión representa el lugar donde aparece LEER?",
         "options": [
-          "No, ambas rutas quedan interrumpidas",
-          "Sí, por el Parque sin pasar por Biblioteca",
-          "Sí, por la Escalera",
-          "Sí, hay una tercera ruta"
+          "Leer entre líneas",
+          "Leer de corrido",
+          "Pasar página",
+          "Quedarse en blanco"
         ],
-        "answer": "No, ambas rutas quedan interrumpidas",
-        "explanation": "El plano solo muestra dos rutas: una pasa por Biblioteca y la otra por Escalera. No hay un tercer enlace dibujado.",
-        "hint": "No inventes conexiones que el plano no muestra.",
-        "imageSource": "route_board.png",
-        "imageDescription": "Plano con dos rutas. Ruta accesible verde: Inicio, Biblioteca, Parque, Museo. Ruta roja: Inicio, Escalera, Museo. No hay otras conexiones dibujadas."
+        "answer": "Leer entre líneas",
+        "explanation": "LEER aparece entre dos líneas. Leer entre líneas es interpretar lo que un texto sugiere sin decirlo de forma explícita.",
+        "hint": "Importa dónde está la palabra, no solo lo que dice.",
+        "imageSource": "rebus_lineas_board.png",
+        "imageDescription": "La palabra LEER está situada en el espacio entre dos líneas horizontales paralelas."
+      },
+      {
+        "prompt": "¿Qué expresión representa PIES apoyado en la franja TIERRA?",
+        "options": [
+          "Tener los pies en la tierra",
+          "Poner pies en polvorosa",
+          "Buscarle tres pies al gato",
+          "Empezar con el pie derecho"
+        ],
+        "answer": "Tener los pies en la tierra",
+        "explanation": "PIES descansa sobre TIERRA. Tener los pies en la tierra significa actuar con realismo.",
+        "hint": "La franja inferior representa el suelo.",
+        "imageSource": "rebus_tierra_board.png",
+        "imageDescription": "El bloque PIES se apoya directamente sobre una franja horizontal rotulada TIERRA."
       }
     ],
-    "instructions": "Observa toda la imagen o escucha su descripción y responde usando los datos mostrados."
+    "instructions": "Interpreta la posición de las palabras y elige la expresión representada.",
+    "activityLabel": "Jeroglíficos"
   },
   {
     "id": "puzzle-27",
@@ -1423,51 +1492,64 @@
   {
     "id": "puzzle-29",
     "order": 29,
-    "contentVersion": 3,
+    "contentVersion": 4,
     "rank": "granMaestro",
-    "title": "El desafío del saber",
-    "difficulty": "Difícil",
+    "title": "Cine: nada es lo que parece",
+    "difficulty": "Media",
     "groups": [],
     "dynamic": "trivia",
     "questions": [
       {
-        "prompt": "¿Qué recurso atribuye cualidades humanas a algo que no es humano?",
+        "prompt": "Su protagonista cree llevar una vida corriente, pero su ciudad es un decorado y quienes lo rodean interpretan papeles para una audiencia. ¿Qué película es?",
         "options": [
-          "Personificación",
-          "Hipérbole",
-          "Onomatopeya",
-          "Enumeración"
+          "The Truman Show",
+          "Matrix",
+          "El origen / Inception",
+          "El sexto sentido"
         ],
-        "answer": "Personificación",
-        "explanation": "La personificación atribuye rasgos humanos a animales, objetos o ideas.",
-        "hint": "Como decir que el viento susurra secretos."
+        "answer": "The Truman Show",
+        "explanation": "La vida de Truman se transmite como un programa de televisión sin que él lo sepa. La audiencia y el decorado distinguen esta historia de una simulación informática.",
+        "hint": "La mentira se produce para un programa de televisión."
       },
       {
-        "prompt": "Todo cuadrado es rectángulo. Una figura es rectángulo. ¿Qué puede concluirse?",
+        "prompt": "Un meteorólogo recuerda lo ocurrido, pero cada mañana vuelve a empezar el mismo día en el pueblo al que fue a cubrir una celebración. ¿Qué película es?",
         "options": [
-          "No se sabe si es cuadrado",
-          "Es necesariamente cuadrado",
-          "No puede ser cuadrado",
-          "Tiene cinco lados"
+          "El día de la marmota / Atrapado en el tiempo",
+          "Volver al futuro / Regreso al futuro",
+          "Interestelar",
+          "El efecto mariposa"
         ],
-        "answer": "No se sabe si es cuadrado",
-        "explanation": "La pertenencia al conjunto de rectángulos no basta para saber si sus cuatro lados son iguales.",
-        "hint": "Una condición necesaria no siempre es suficiente."
+        "answer": "El día de la marmota / Atrapado en el tiempo",
+        "explanation": "En Groundhog Day, el meteorólogo Phil Connors revive la misma jornada. No controla una máquina del tiempo.",
+        "hint": "El evento del pueblo gira alrededor de una marmota."
       },
       {
-        "prompt": "¿En qué par la tilde distingue una palabra interrogativa de una relativa?",
+        "prompt": "Un joven altera el encuentro de sus padres y debe conseguir que se enamoren para no desaparecer. Su transporte necesita alcanzar una velocidad concreta. ¿Qué película es?",
         "options": [
-          "Cómo / como",
-          "Té / te",
-          "Él / el",
-          "Dé / de"
+          "Volver al futuro / Regreso al futuro",
+          "El día de la marmota / Atrapado en el tiempo",
+          "El origen / Inception",
+          "La llegada"
         ],
-        "answer": "Cómo / como",
-        "explanation": "Cómo puede ser interrogativo; como puede ser relativo o comparativo. Los otros pares distinguen funciones diferentes.",
-        "hint": "Piensa en «No sé cómo hacerlo» frente a «Hazlo como quieras»."
+        "answer": "Volver al futuro / Regreso al futuro",
+        "explanation": "Marty viaja a 1955 en el DeLorean y pone en peligro su propia existencia al interferir en la historia de sus padres.",
+        "hint": "El vehículo es un DeLorean."
+      },
+      {
+        "prompt": "Una empresa obtiene energía de los gritos de niños. Dos trabajadores descubren que la risa resulta más poderosa. ¿Qué película es?",
+        "options": [
+          "Monsters, Inc. / Monstruos, S. A.",
+          "Monsters University",
+          "Coco",
+          "Del revés / Intensa-Mente"
+        ],
+        "answer": "Monsters, Inc. / Monstruos, S. A.",
+        "explanation": "En Monsters, Inc., Sulley y Mike descubren el potencial energético de la risa. Monsters University cuenta su etapa universitaria anterior.",
+        "hint": "La niña que entra en su mundo recibe el apodo de Boo."
       }
     ],
-    "instructions": "Lee la pregunta en su contexto y elige una respuesta."
+    "instructions": "Distingue las historias por sus detalles decisivos. Elige la película que cumple todas las pistas.",
+    "activityLabel": "Cine"
   },
   {
     "id": "puzzle-30",
