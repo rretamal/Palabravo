@@ -46,9 +46,15 @@ public sealed class ReferralService(IPuzzleRepository puzzles, WeeklyChallengeSe
                 if (weekly is not null) await OpenGameAsync(weekly.Id, PuzzleMode.Weekly, false);
                 return;
             }
-            if (pending is not { } id || await puzzles.GetByIdAsync(id) is null) { pending = null; return; }
+            if (pending is not { } id) return;
             pending = null;
-            await OpenGameAsync(id, PuzzleMode.Challenge, true);
+            if (await puzzles.GetByIdAsync(id) is null)
+            {
+                await Shell.Current.DisplayAlertAsync("Reto no disponible",
+                    "No se pudo cargar el reto compartido. Actualiza Palabravo y vuelve a abrir el enlace.", "Cerrar");
+                return;
+            }
+            await OpenGameAsync(id, ReferralLink.ModeFor(id), true);
         }
         finally { opening = false; }
     }

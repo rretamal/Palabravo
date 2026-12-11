@@ -106,6 +106,7 @@ public partial class GameViewModel(
         Title = state.Mode switch
         {
             PuzzleMode.Daily => "Reto diario",
+            PuzzleMode.SharedDaily => "Reto diario compartido",
             PuzzleMode.Weekly => $"{coordinator.CurrentWeekly?.Flag} Reto semanal",
             _ => $"Reto {state.Puzzle.Order}"
         };

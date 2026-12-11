@@ -52,6 +52,7 @@ public partial class ResultViewModel(GameCoordinator coordinator, WeeklyChalleng
         Eyebrow = result.Mode switch
         {
             PuzzleMode.Daily => "RETO DIARIO",
+            PuzzleMode.SharedDaily => "RETO DIARIO COMPARTIDO",
             PuzzleMode.Weekly => $"{coordinator.CurrentWeekly?.Flag} RETO DE LA SEMANA",
             _ => "CAMINO PALABRAVO"
         };
@@ -137,6 +138,12 @@ public partial class ResultViewModel(GameCoordinator coordinator, WeeklyChalleng
         await Shell.Current.GoToAsync(route);
     }
 
+    private static string SharePuzzleLabel(GameResult result) =>
+        Core.Services.ReferralLink.TryGetDailyDate(result.PuzzleId, out var date)
+            ? $"el reto diario del {date:dd/MM/yyyy}"
+            : result.Mode == PuzzleMode.Daily ? $"el reto diario del {result.PlayedOn:dd/MM/yyyy}"
+            : $"«{result.PuzzleTitle}»";
+
     public string BuildShareText(string? challengeUrl = null)
     {
         var result = coordinator.LastResult;
@@ -146,7 +153,7 @@ public partial class ResultViewModel(GameCoordinator coordinator, WeeklyChalleng
         if (result.Mode == PuzzleMode.Weekly && coordinator.CurrentWeekly is { } weekly)
             return $"{weekly.Flag} {weekly.Share.Title} — Palabravo\n\n{ShareResultText}\n\n{weekly.Share.Message}\n\n{challengeUrl ?? "https://palabravo.app/semanal"}";
 
-        var label = result.Mode == PuzzleMode.Daily ? $"el reto diario del {result.PlayedOn:dd/MM}" : $"«{result.PuzzleTitle}»";
+        var label = SharePuzzleLabel(result);
         return $"🟧 PALABRAVO · Te reto a resolver {label}\n\n{ShareResultText}\n\n¿Puedes encontrar las cuatro conexiones?\n\n{Core.Services.ReferralLink.Build(result.PuzzleId)}\nCódigo de reto: {result.PuzzleId}";
     }
 
@@ -159,9 +166,7 @@ public partial class ResultViewModel(GameCoordinator coordinator, WeeklyChalleng
         if (result.Mode == PuzzleMode.Weekly && coordinator.CurrentWeekly is { } weekly)
             return $"{weekly.Flag} {weekly.Share.Title} — Palabravo\n\n{ShareResultText}\n\nCompleté el reto de esta semana.\n\nhttps://palabravo.app/semanal";
 
-        var label = result.Mode == PuzzleMode.Daily
-            ? $"el reto diario del {result.PlayedOn:dd/MM}"
-            : $"«{result.PuzzleTitle}»";
+        var label = SharePuzzleLabel(result);
         return $"🟧 PALABRAVO · Completé {label}\n\n{ShareResultText}\n\n{Core.Services.ReferralLink.Build(result.PuzzleId)}";
     }
 

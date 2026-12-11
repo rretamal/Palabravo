@@ -73,6 +73,7 @@ public sealed class ProgressService(IProgressStore store, IClock clock)
         {
             PuzzleMode.Daily => $"daily:{result.PlayedOn:yyyy-MM-dd}",
             PuzzleMode.Weekly => $"weekly:{result.PuzzleId}",
+            PuzzleMode.SharedDaily => $"shared:{result.PuzzleId}",
             _ => $"challenge:{result.PuzzleId}"
         };
 

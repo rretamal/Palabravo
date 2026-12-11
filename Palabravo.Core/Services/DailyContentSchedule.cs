@@ -20,6 +20,13 @@ public static class DailyContentSchedule
         return copy;
     }
 
+    // Invitations resolve only published identities, without selecting today's puzzle or an archive fallback.
+    public static PuzzleDefinition? FindById(DailyChallengeCatalog catalog, string id)
+    {
+        DailyChallengeValidator.Validate(catalog);
+        return catalog.Entries.FirstOrDefault(e => e.Puzzle.Id == id)?.Puzzle;
+    }
+
     public static string SaveSelection(DateOnly date, PuzzleDefinition puzzle) =>
         JsonSerializer.Serialize(new DailyChallengeEntry { Date = date, Puzzle = puzzle });
 

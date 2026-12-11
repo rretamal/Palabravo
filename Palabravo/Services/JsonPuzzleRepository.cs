@@ -55,13 +55,18 @@ public sealed class JsonPuzzleRepository : IPuzzleRepository
     }
 
     public async Task<PuzzleDefinition?> GetByIdAsync(string id) =>
-        (await GetAllAsync()).FirstOrDefault(x => string.Equals(x.Id, id, StringComparison.OrdinalIgnoreCase));
+        ReferralLink.TryGetDailyDate(id, out var date)
+            ? await ResolveDailyAsync(date, id)
+            : (await GetAllAsync()).FirstOrDefault(x => string.Equals(x.Id, id, StringComparison.OrdinalIgnoreCase));
 
     private readonly SemaphoreSlim dailyGate = new(1, 1);
     private DailyChallengeCatalog? dailyCatalog;
     private DateTimeOffset dailyCheckedAt;
 
-    public async Task<PuzzleDefinition> GetDailyAsync(DateOnly date)
+    public async Task<PuzzleDefinition> GetDailyAsync(DateOnly date) =>
+        (await ResolveDailyAsync(date))!;
+
+    private async Task<PuzzleDefinition?> ResolveDailyAsync(DateOnly date, string? requiredId = null)
     {
         await dailyGate.WaitAsync();
         try
@@ -103,6 +108,9 @@ public sealed class JsonPuzzleRepository : IPuzzleRepository
                 }
                 catch { /* Keep the last validated calendar. */ }
             }
+            if (requiredId is not null)
+                return DailyContentSchedule.FindById(dailyCatalog, requiredId);
+
             var selectionFile = Path.Combine(FileSystem.AppDataDirectory, $"daily_selection_{date:yyyy-MM-dd}.json");
             try
             {

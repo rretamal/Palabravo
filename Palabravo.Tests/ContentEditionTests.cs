@@ -14,6 +14,23 @@ public sealed class ContentEditionTests
     private static PuzzleDefinition Copy(PuzzleDefinition puzzle) => JsonSerializer.Deserialize<PuzzleDefinition>(JsonSerializer.Serialize(puzzle), Options)!;
 
     [Fact]
+    public async Task Daily_invitation_keeps_its_content_when_played_the_next_day_without_advancing_the_path()
+    {
+        var catalog = Load<DailyChallengeCatalog>("daily.json");
+        var id = ReferralLink.Parse(new Uri(ReferralLink.Build("daily-2026-12-11")))!;
+        var puzzle = DailyContentSchedule.FindById(catalog, id)!;
+        Assert.Equal("daily-2026-12-11", puzzle.Id);
+        Assert.NotEqual(puzzle.Id, DailyContentSchedule.Select(catalog, new(2026, 12, 12))!.Id);
+        Assert.Null(DailyContentSchedule.FindById(catalog, "daily-2026-01-01"));
+        var result = Complete(puzzle, ReferralLink.ModeFor(id), new(2026, 12, 12));
+        var progress = new ProgressService(new MemoryStore(), new Clock());
+        await progress.RecordCompletionAsync(result);
+        Assert.Equal(0, progress.Current.FixedChallengesCompleted);
+        Assert.True(progress.Current.Completions.ContainsKey("shared:daily-2026-12-11"));
+        Assert.DoesNotContain("daily:2026-12-12", progress.Current.Completions.Keys);
+    }
+
+    [Fact]
     public void Dated_daily_calendar_is_independent_playable_and_has_complete_coverage()
     {
         var daily = Load<DailyChallengeCatalog>("daily.json");

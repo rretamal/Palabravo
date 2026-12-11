@@ -12,7 +12,8 @@ public enum PuzzleMode
 {
     Challenge,
     Daily,
-    Weekly
+    Weekly,
+    SharedDaily
 }
 
 public enum SubmissionKind

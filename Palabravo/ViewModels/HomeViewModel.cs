@@ -102,12 +102,12 @@ public partial class HomeViewModel(IPuzzleRepository puzzles, ProgressService pr
     [RelayCommand]
     private async Task OpenChallengeCodeAsync()
     {
-        var code = await Shell.Current.DisplayPromptAsync("Reto de un amigo", "Ingresa el código del reto (por ejemplo, 07).", "Abrir", "Cancelar", maxLength: 20);
+        var code = await Shell.Current.DisplayPromptAsync("Reto de un amigo", "Ingresa el código del reto (por ejemplo, 07 o daily-2026-12-11).", "Abrir", "Cancelar", maxLength: 20);
         if (code is null) return;
         var id = ReferralLink.PuzzleFromCode(code);
         if (id is null || await puzzles.GetByIdAsync(id) is null) { await Shell.Current.DisplayAlertAsync("Código no válido", "Ingresa el código de un reto disponible.", "Cerrar"); return; }
         await Shell.Current.GoToAsync(nameof(Views.GamePage), new Dictionary<string, object>
-        { ["puzzleId"] = id, ["mode"] = "Challenge", ["referred"] = true });
+        { ["puzzleId"] = id, ["mode"] = ReferralLink.ModeFor(id).ToString(), ["referred"] = true });
     }
 
     [RelayCommand]
