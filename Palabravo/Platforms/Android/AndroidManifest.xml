@@ -2,8 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 	<application android:allowBackup="true" android:icon="@mipmap/appicon" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true">
 		<meta-data android:name="com.google.android.gms.games.APP_ID" android:value="@string/google_play_games_app_id" />
-		<!-- Google sample application ID. Replace together with production ad units. -->
-		<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-3940256099942544~3347511713" />
+		<!-- AdMob application linked to com.palabravo.app on Google Play. -->
+		<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-6103700775321270~1988811920" />
 		<meta-data android:name="firebase_analytics_collection_enabled" android:value="false" />
 		<meta-data android:name="firebase_crashlytics_collection_enabled" android:value="false" />
 	</application>
