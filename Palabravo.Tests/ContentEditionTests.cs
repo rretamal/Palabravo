@@ -71,8 +71,8 @@ public sealed class ContentEditionTests
             .Concat(daily.Entries.SelectMany(e => e.Puzzle.Questions).Select(q => q.Prompt))
             .Concat(Load<WeeklyChallengeCatalog>("weekly.json").Challenges.SelectMany(w => w.FinalQuestions).Select(q => q.Prompt))
             .Select(prompt => prompt.Trim().ToUpperInvariant()).ToList();
-        Assert.Equal(200, prompts.Count);
-        Assert.Equal(200, prompts.Distinct().Count());
+        Assert.Equal(204, prompts.Count);
+        Assert.Equal(204, prompts.Distinct().Count());
     }
 
     [Fact]

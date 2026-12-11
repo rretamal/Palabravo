@@ -159,11 +159,15 @@ public partial class RankingViewModel(
         activeWeeklyId = weekly?.Id;
         if (weekly is null)
         {
-            Entries.Clear(); HasEntries = false; ShowMyPosition = false; ShowEmpty = false; ShowError = true;
+            ClearRanking();
+            ShowParticipationGate = false;
+            ShowEmpty = true;
             Heading = "Ranking semanal";
             Description = "Todos compiten resolviendo el mismo reto.";
-            NextResetText = "No hay un reto semanal activo";
-            ErrorMessage = "No hay un reto semanal activo en este momento.";
+            NextResetText = "Sin competencia activa";
+            EmptyTitle = "No hay un reto semanal activo";
+            EmptyText = "La última competencia terminó. Cuando se publique un nuevo reto semanal, podrás jugar y consultar su clasificación aquí.";
+            ErrorMessage = string.Empty;
             return;
         }
 

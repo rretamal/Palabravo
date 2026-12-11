@@ -721,6 +721,126 @@
         "title": "Entre notas y paisajes",
         "message": "Completé Entre notas y paisajes en Palabravo. ¿Te animas al reto semanal?"
       }
+    },
+    {
+      "id": "espanol-2026-12-07",
+      "title": "Entre páginas y rumbos",
+      "subtitle": "Conexiones para leer, explorar y orientarse",
+      "country": "ES",
+      "flag": "🧭",
+      "startsAt": "2026-12-07T03:00:00Z",
+      "endsAt": "2026-12-14T03:00:00Z",
+      "puzzle": {
+        "id": "weekly-espanol-2026-12-07",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "title": "Entre páginas y rumbos",
+        "difficulty": "Especial",
+        "dynamic": "connections",
+        "instructions": "Forma cuatro grupos de cuatro palabras. Algunas conexiones hablan de libros; otras te ayudan a orientarte. Después responde las cuatro preguntas finales.",
+        "groups": [
+          {
+            "category": "Partes de un libro",
+            "words": [
+              "LOMO",
+              "PORTADA",
+              "ÍNDICE",
+              "PRÓLOGO"
+            ],
+            "hint": "Piensa en lo que puedes encontrar al mirar y abrir un libro.",
+            "explanation": "El lomo une las tapas; la portada presenta el título; el índice organiza el contenido y el prólogo introduce la obra."
+          },
+          {
+            "category": "Referencias de una embarcación",
+            "words": [
+              "PROA",
+              "POPA",
+              "BABOR",
+              "ESTRIBOR"
+            ],
+            "hint": "Dos indican extremos y dos indican costados.",
+            "explanation": "La proa es la parte delantera y la popa la trasera. Mirando hacia proa, babor queda a la izquierda y estribor a la derecha."
+          },
+          {
+            "category": "Palabras que pueden ir antes de «solar»",
+            "words": [
+              "SISTEMA",
+              "PANEL",
+              "ECLIPSE",
+              "PROTECTOR"
+            ],
+            "hint": "Busca una misma palabra que pueda acompañar a las cuatro.",
+            "explanation": "Sistema solar, panel solar, eclipse solar y protector solar son combinaciones habituales. La conexión es la palabra que las acompaña."
+          },
+          {
+            "category": "Sentidos del cuerpo",
+            "words": [
+              "VISTA",
+              "OÍDO",
+              "OLFATO",
+              "TACTO"
+            ],
+            "hint": "Son formas de percibir lo que te rodea.",
+            "explanation": "La vista permite percibir luz e imágenes; el oído, sonidos; el olfato, olores y el tacto, sensaciones como presión y temperatura."
+          }
+        ]
+      },
+      "finalQuestions": [
+        {
+          "prompt": "En un libro, ¿qué sección suele presentar la obra antes de que empiece el texto principal?",
+          "options": [
+            "Índice",
+            "Glosario",
+            "Prólogo",
+            "Apéndice"
+          ],
+          "answer": "Prólogo",
+          "explanation": "El prólogo es un texto introductorio. El índice sirve para localizar contenidos; el glosario explica términos y el apéndice añade información complementaria."
+        },
+        {
+          "prompt": "Si estás en una embarcación mirando hacia proa, ¿a qué lado queda babor?",
+          "options": [
+            "A la izquierda",
+            "A la derecha",
+            "Detrás de ti",
+            "Encima de ti"
+          ],
+          "answer": "A la izquierda",
+          "explanation": "Los costados se nombran mirando hacia la proa: babor queda a la izquierda y estribor a la derecha."
+        },
+        {
+          "prompt": "¿Qué astro se interpone entre la Tierra y el Sol durante un eclipse solar?",
+          "options": [
+            "Marte",
+            "La Tierra",
+            "Venus",
+            "La Luna"
+          ],
+          "answer": "La Luna",
+          "explanation": "En un eclipse solar, la Luna pasa entre la Tierra y el Sol y oculta total o parcialmente el disco solar para una parte de la Tierra."
+        },
+        {
+          "prompt": "Reconoces una moneda por su relieve dentro de un bolsillo, sin mirarla. ¿Qué sentido usas principalmente?",
+          "options": [
+            "El oído",
+            "El tacto",
+            "La vista",
+            "El olfato"
+          ],
+          "answer": "El tacto",
+          "explanation": "El tacto permite percibir el relieve y la forma de la moneda mediante el contacto, sin necesidad de verla."
+        }
+      ],
+      "badge": {
+        "id": "badge-espanol-2026-12-07",
+        "name": "Entre páginas y rumbos",
+        "icon": "🧭"
+      },
+      "share": {
+        "title": "Entre páginas y rumbos 🧭",
+        "message": "Completé Entre páginas y rumbos en Palabravo. ¿Puedes mejorar mi resultado?"
+      }
     }
   ]
 }
