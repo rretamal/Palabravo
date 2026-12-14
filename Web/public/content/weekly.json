@@ -841,6 +841,126 @@
         "title": "Entre páginas y rumbos 🧭",
         "message": "Completé Entre páginas y rumbos en Palabravo. ¿Puedes mejorar mi resultado?"
       }
+    },
+    {
+      "id": "espanol-2026-12-14",
+      "title": "Entre bambalinas y caminos",
+      "subtitle": "Cuatro conexiones entre el escenario y el camino",
+      "country": "ES",
+      "flag": "🎭",
+      "startsAt": "2026-12-14T03:00:00Z",
+      "endsAt": "2026-12-21T03:00:00Z",
+      "puzzle": {
+        "id": "weekly-espanol-2026-12-14",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "title": "Entre bambalinas y caminos",
+        "difficulty": "Especial",
+        "dynamic": "connections",
+        "instructions": "Forma cuatro grupos de cuatro palabras. Luego responde las preguntas finales.",
+        "groups": [
+          {
+            "category": "Oficios del teatro",
+            "words": [
+              "APUNTADOR",
+              "TRAMOYISTA",
+              "DRAMATURGO",
+              "ACOMODADOR"
+            ],
+            "hint": "Piensa en quienes ayudan a que ocurra una función.",
+            "explanation": "El dramaturgo escribe la obra, el apuntador presta ayuda con el texto, el tramoyista mueve elementos del escenario y el acomodador orienta al público."
+          },
+          {
+            "category": "Completan «paso de ___»",
+            "words": [
+              "CEBRA",
+              "PEATONES",
+              "NIVEL",
+              "MONTAÑA"
+            ],
+            "hint": "Las cuatro completan un nombre relacionado con cruzar.",
+            "explanation": "Paso de cebra y de peatones suelen designar un cruce a pie; un paso de nivel cruza una vía férrea y un paso de montaña permite atravesar una zona montañosa."
+          },
+          {
+            "category": "Unidades de longitud",
+            "words": [
+              "PULGADA",
+              "MILLA",
+              "METRO",
+              "YARDA"
+            ],
+            "hint": "Con ellas puedes expresar una distancia.",
+            "explanation": "El metro pertenece al sistema métrico; la pulgada, la milla y la yarda también son unidades de longitud."
+          },
+          {
+            "category": "Adverbios de lugar que terminan en í o á",
+            "words": [
+              "AQUÍ",
+              "ALLÍ",
+              "ACÁ",
+              "ALLÁ"
+            ],
+            "hint": "No nombran un lugar; sitúan algo respecto de quien habla.",
+            "explanation": "Aquí, allí, acá y allá señalan dónde está algo sin nombrar el lugar."
+          }
+        ]
+      },
+      "finalQuestions": [
+        {
+          "prompt": "El equipo debe cambiar el decorado entre escenas. ¿Qué oficio se asocia directamente con esa tarea?",
+          "options": [
+            "Dramaturgo",
+            "Tramoyista",
+            "Acomodador",
+            "Apuntador"
+          ],
+          "answer": "Tramoyista",
+          "explanation": "La tramoya comprende los elementos escénicos y los mecanismos que los mueven."
+        },
+        {
+          "prompt": "Llegas a un «paso de nivel». ¿Qué vía se cruza con el camino?",
+          "options": [
+            "Una ciclovía",
+            "Un canal de navegación",
+            "Una pista de aterrizaje",
+            "Una vía férrea"
+          ],
+          "answer": "Una vía férrea",
+          "explanation": "En un paso de nivel, el camino y la vía férrea se cruzan a la misma altura."
+        },
+        {
+          "prompt": "Si alguien mide un largo en pulgadas, ¿qué está midiendo?",
+          "options": [
+            "Una distancia",
+            "Una capacidad",
+            "Una duración",
+            "Una temperatura"
+          ],
+          "answer": "Una distancia",
+          "explanation": "La pulgada es una unidad de longitud, no de volumen, tiempo ni temperatura."
+        },
+        {
+          "prompt": "«Deja esa caja aquí». ¿Qué aporta «aquí» a la instrucción?",
+          "options": [
+            "Quién recibe la caja",
+            "Cuándo se entrega",
+            "Dónde hay que dejarla",
+            "Cuántas cajas hay"
+          ],
+          "answer": "Dónde hay que dejarla",
+          "explanation": "Aquí indica el lugar de la acción."
+        }
+      ],
+      "badge": {
+        "id": "badge-espanol-2026-12-14",
+        "name": "Entre bambalinas y caminos",
+        "icon": "🎭"
+      },
+      "share": {
+        "title": "Entre bambalinas y caminos 🎭",
+        "message": "Completé Entre bambalinas y caminos en Palabravo. ¿Puedes mejorar mi resultado?"
+      }
     }
   ]
 }
