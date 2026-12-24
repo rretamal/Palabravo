@@ -961,6 +961,126 @@
         "title": "Entre bambalinas y caminos 🎭",
         "message": "Completé Entre bambalinas y caminos en Palabravo. ¿Puedes mejorar mi resultado?"
       }
+    },
+    {
+      "id": "espanol-2026-12-24",
+      "title": "La estrella del árbol",
+      "subtitle": "Cuatro conexiones para celebrar la Navidad",
+      "country": "ES",
+      "flag": "🎄",
+      "startsAt": "2026-12-24T03:00:00Z",
+      "endsAt": "2026-12-28T03:00:00Z",
+      "puzzle": {
+        "id": "weekly-espanol-2026-12-24",
+        "order": 0,
+        "contentVersion": 1,
+        "rank": "novato",
+        "title": "La estrella del árbol",
+        "difficulty": "Especial",
+        "dynamic": "connections",
+        "instructions": "Forma cuatro grupos de cuatro palabras. Luego responde las preguntas finales.",
+        "groups": [
+          {
+            "category": "Partes de un árbol",
+            "words": [
+              "COPA",
+              "RAÍZ",
+              "TRONCO",
+              "RAMA"
+            ],
+            "hint": "Imagina un pino desde el suelo hasta la punta.",
+            "explanation": "La raíz fija el árbol al suelo, el tronco lo sostiene y las ramas con sus hojas forman la copa."
+          },
+          {
+            "category": "Completan «estrella de ___»",
+            "words": [
+              "MAR",
+              "BELÉN",
+              "CINE",
+              "ROCK"
+            ],
+            "hint": "Busca una palabra que puede brillar en el cielo o en un escenario.",
+            "explanation": "La estrella de mar es un animal y la de Belén guía a los Reyes Magos en el relato navideño. También llamamos estrellas a grandes figuras del cine y del rock."
+          },
+          {
+            "category": "Instrumentos de percusión",
+            "words": [
+              "PANDERETA",
+              "CASCABEL",
+              "TAMBOR",
+              "MARACAS"
+            ],
+            "hint": "Puedes llevar el ritmo con un golpe o una sacudida.",
+            "explanation": "El tambor se golpea, las maracas y el cascabel se sacuden y la pandereta admite ambas técnicas."
+          },
+          {
+            "category": "Empiezan por «pan»",
+            "words": [
+              "PANTALLA",
+              "PANTANO",
+              "PANTERA",
+              "PANTALÓN"
+            ],
+            "hint": "Las tres primeras letras esconden algo que se sirve en la mesa.",
+            "explanation": "Pantalla, pantano, pantera y pantalón empiezan por las letras de la palabra «pan»."
+          }
+        ]
+      },
+      "finalQuestions": [
+        {
+          "prompt": "Al mirar un bosque desde el aire, ¿qué parte de los árboles forma el techo verde?",
+          "options": [
+            "La corteza",
+            "La copa",
+            "La raíz",
+            "El tronco"
+          ],
+          "answer": "La copa",
+          "explanation": "Las ramas y las hojas de las copas vecinas se juntan y forman una cubierta sobre el bosque."
+        },
+        {
+          "prompt": "Si una estrella de cine «brilla» en su última película, ¿qué quiere decir la crítica?",
+          "options": [
+            "Que interpreta a una astrónoma",
+            "Que aparece de noche",
+            "Que lleva lentejuelas",
+            "Que destaca por su actuación"
+          ],
+          "answer": "Que destaca por su actuación",
+          "explanation": "En sentido figurado, brillar es sobresalir por alguna cualidad."
+        },
+        {
+          "prompt": "¿Qué suena al chocar contra las paredes de un cascabel cuando lo agitas?",
+          "options": [
+            "Una bolita suelta",
+            "Una cuerda tensa",
+            "Un parche de cuero",
+            "Una columna de aire"
+          ],
+          "answer": "Una bolita suelta",
+          "explanation": "El cascabel encierra una pequeña pieza que golpea la cubierta metálica al moverse."
+        },
+        {
+          "prompt": "¿En qué palabra «pan» es también la primera sílaba completa?",
+          "options": [
+            "Panel",
+            "Panadero",
+            "Pantano",
+            "Panera"
+          ],
+          "answer": "Pantano",
+          "explanation": "Pantano se divide en pan-ta-no. En pa-nel, pa-na-de-ro y pa-ne-ra, la ene pasa a la segunda sílaba."
+        }
+      ],
+      "badge": {
+        "id": "badge-espanol-2026-12-24",
+        "name": "La estrella del árbol",
+        "icon": "🎄"
+      },
+      "share": {
+        "title": "La estrella del árbol 🎄",
+        "message": "Completé La estrella del árbol en Palabravo. ¿Puedes mejorar mi resultado?"
+      }
     }
   ]
 }
